@@ -1,0 +1,1 @@
+[Discord Server](https://discord.gg/5Z3KKvU) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/armourers-workshop) | [Reddit](https://www.reddit.com/r/ArmourersWorkshop/)
