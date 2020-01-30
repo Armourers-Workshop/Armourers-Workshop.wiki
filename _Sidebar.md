@@ -6,7 +6,7 @@
 * Tips & Tricks
 * [Change Log](Change-Log)
 * Mod Compatibility
-* Config File
+* Configuration File
 * [Commands](Commands)
 ## Blocks
 * Armourer
