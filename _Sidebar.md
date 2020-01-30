@@ -5,6 +5,7 @@
 * [FAQ](FAQ)
 * Tips & Tricks
 * [Change Log](Change-Log)
+* Config File
 * [Commands](Commands)
 ## Blocks
 * Armourer
