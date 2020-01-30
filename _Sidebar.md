@@ -1,6 +1,9 @@
 # Navigation
 ## General
 * [Home](Home)
+* Wardrobe
+* Dyes
+* Skin Types
 * [Guides](Guides)
 * [FAQ](FAQ)
 * Tips & Tricks
