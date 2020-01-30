@@ -4,6 +4,7 @@
 * Guides
 * [FAQ](FAQ)
 * Tips & Tricks
+* [Change Log](Change-Log)
 * [Commands](Commands)
 ## Blocks
 * Armourer
