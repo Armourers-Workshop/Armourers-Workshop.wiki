@@ -12,6 +12,7 @@
 * [~~Palette~~](#palette)
 # Tools
 ## Paintbrush
+![Paintbrush](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/paintbrush.png)
 ## Paint Roller
 ## Colour Picker
 ## Burn Tool
