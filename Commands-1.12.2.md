@@ -1,5 +1,3 @@
-# Armourer's Workshop - Help  
-  
 ## Commands  
 Commands can run with the prefix /armourers.
   
