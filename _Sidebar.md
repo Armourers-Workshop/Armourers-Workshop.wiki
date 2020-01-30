@@ -2,8 +2,8 @@
 ## General
 * [Home](Home)
 * Guides
-* FAQ
-* Commands
+* [FAQ](FAQ)
+* [Commands](Commands)
 ## Blocks
 * Armourer
 * ~~Mini Armourer~~
