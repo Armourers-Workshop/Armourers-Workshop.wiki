@@ -19,3 +19,27 @@
 * Hologram Projector
 * Outfit Maker
 ## Items
+* Skin
+* Paintbrush
+* Paint Roller
+* Colour Picker
+* Burn Tool
+* Dodge Tool
+* Colour Noise Tool
+* Shade Noise Tool
+* Hue Tool
+* Blending Tool
+* Block Marker
+* ~~Paintball Gun~~
+* palette
+* Mannequin Tool
+* Wand Of Style
+* Soap
+* Dye Bottle
+* Guide Book
+* Armourers Hammer
+* Debug Tool
+* Skin Unlock
+* Linking Tool
+* Gift Sack
+* Armour Container
