@@ -23,19 +23,20 @@
 * Hologram Projector
 * Outfit Maker
 ## Items
+* Painting Tools
+  * Paintbrush
+  * Paint Roller
+  * Colour Picker
+  * Burn Tool
+  * Dodge Tool
+  * Colour Noise Tool
+  * Shade Noise Tool
+  * Hue Tool
+  * Blending Tool
+  * ~~Paintball Gun~~
+  * ~~Palette~~
 * Skin
-* Paintbrush
-* Paint Roller
-* Colour Picker
-* Burn Tool
-* Dodge Tool
-* Colour Noise Tool
-* Shade Noise Tool
-* Hue Tool
-* Blending Tool
 * Block Marker
-* ~~Paintball Gun~~
-* ~~Palette~~
 * Mannequin Tool
 * Wand Of Style
 * Soap
