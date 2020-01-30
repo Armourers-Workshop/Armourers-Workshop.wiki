@@ -33,7 +33,7 @@
   * [Shade Noise Tool](Painting-Tools#shade-noise-tool)
   * [Hue Tool](Painting-Tools#hue-tool)
   * [Blending Tool](Painting-Tools#blending-tool)
- * [~~Paintball Gun~~](Painting-Tools#paintball-gun)
+  * [~~Paintball Gun~~](Painting-Tools#paintball-gun)
   * [~~Palette~~](Painting-Tools#palette)
 * Skin
 * Block Marker
