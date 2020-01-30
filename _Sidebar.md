@@ -3,6 +3,7 @@
 * [Home](Home)
 * Guides
 * [FAQ](FAQ)
+* Tips & Tricks
 * [Commands](Commands)
 ## Blocks
 * Armourer
