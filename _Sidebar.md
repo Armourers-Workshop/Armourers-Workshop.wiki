@@ -1,7 +1,7 @@
 # Navigation
 ## General
 * [Home](Home)
-* Guides
+* [Guides](Guides)
 * [FAQ](FAQ)
 * Tips & Tricks
 * [Change Log](Change-Log)
