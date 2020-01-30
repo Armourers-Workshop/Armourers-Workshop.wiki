@@ -31,7 +31,7 @@
 * Blending Tool
 * Block Marker
 * ~~Paintball Gun~~
-* palette
+* ~~Palette~~
 * Mannequin Tool
 * Wand Of Style
 * Soap
