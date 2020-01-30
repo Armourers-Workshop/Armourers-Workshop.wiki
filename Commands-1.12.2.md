@@ -1,5 +1,4 @@
-## Commands  
-Commands can run with the prefix /armourers.
+Commands can run with the prefix `/armourers`.
   
 #### Admin Panel  
 **Usage:** `/armourers adminPanel`  
