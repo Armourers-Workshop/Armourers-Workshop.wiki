@@ -6,11 +6,11 @@
 * Commands
 ## Blocks
 * Armourer
-* Mini Armourer
+* ~~Mini Armourer~~
 * Skin Library
 * Global Skin Library
 * Skin Cubes
-* colour Mixer
+* Colour Mixer
 * Mannequin
 * Doll
 * Skinning Table
