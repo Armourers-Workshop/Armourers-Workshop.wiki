@@ -5,6 +5,7 @@
 * [FAQ](FAQ)
 * Tips & Tricks
 * [Change Log](Change-Log)
+* Mod Compatibility
 * Config File
 * [Commands](Commands)
 ## Blocks
