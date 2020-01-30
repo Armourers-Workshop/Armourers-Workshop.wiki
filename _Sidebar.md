@@ -24,17 +24,17 @@
 * Outfit Maker
 ## Items
 * [Painting Tools](Painting-Tools)
-  * [Paintbrush](#paintbrush)
-  * [Paint Roller](#paint-roller)
-  * [Colour Picker](#colour-picker)
-  * [Burn Tool](#burn-tool)
-  * [Dodge Tool](#dodge-tool)
-  * [Colour Noise Tool](#colour-noise-tool)
-  * [Shade Noise Tool](#shade-noise-tool)
-  * [Hue Tool](#hue-tool)
-  * [Blending Tool](#blending-tool)
- * [~~Paintball Gun~~](#paintball-gun)
-  * [~~Palette~~](#palette)
+  * [Paintbrush](Painting-Tools#paintbrush)
+  * [Paint Roller](Painting-Tools#paint-roller)
+  * [Colour Picker](Painting-Tools#colour-picker)
+  * [Burn Tool](Painting-Tools#burn-tool)
+  * [Dodge Tool](Painting-Tools#dodge-tool)
+  * [Colour Noise Tool](Painting-Tools#colour-noise-tool)
+  * [Shade Noise Tool](Painting-Tools#shade-noise-tool)
+  * [Hue Tool](Painting-Tools#hue-tool)
+  * [Blending Tool](Painting-Tools#blending-tool)
+ * [~~Paintball Gun~~](Painting-Tools#paintball-gun)
+  * [~~Palette~~](Painting-Tools#palette)
 * Skin
 * Block Marker
 * Mannequin Tool
