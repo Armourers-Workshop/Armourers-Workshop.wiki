@@ -25,7 +25,7 @@
 * Dye Table
 * Hologram Projector
 * Outfit Maker
-## Items
+## [Items](Items)
 * [Skin](Items#skin)
 * Skin Template
 * Block Marker
