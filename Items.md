@@ -14,10 +14,8 @@
   * [~~Palette~~](#palette)
 ## Skin
 # Painting Tools
-## Paintbrush
-![Paintbrush](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/paintbrush.png)
-## Paint Roller
-![Paint Roller](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/paint-roller.png)
+## ![Paintbrush](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/paintbrush.png) Paintbrush
+## ![Paint Roller](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/paint-roller.png) Paint Roller
 ## Colour Picker
 ## Burn Tool
 ## Dodge Tool
