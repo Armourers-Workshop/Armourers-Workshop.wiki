@@ -52,5 +52,5 @@
 * [Commands](Commands)
 * Configuration File
 * Mod Compatibility
-* Skin Types / Data Types
+* [Data Types](Data-Types)
 * Armour File Format
