@@ -1,16 +1,11 @@
 # Navigation
 ## General
 * [Home](Home)
-* Wardrobe
-* Dyes
-* Skin Types
 * [Guides](Guides)
 * [FAQ](FAQ)
 * Tips & Tricks
-* [Change Log](Change-Log)
-* Mod Compatibility
-* Configuration File
-* [Commands](Commands)
+* Wardrobe
+* Dye System
 ## Blocks
 * Armourer
 * ~~Mini Armourer~~
@@ -52,3 +47,10 @@
   * [Blending Tool](Items#blending-tool)
   * [~~Paintball Gun~~](Items#paintball-gun)
   * [~~Palette~~](Items#palette)
+## Miscellaneous
+* [Change Log](Change-Log)
+* [Commands](Commands)
+* Configuration File
+* Mod Compatibility
+* Skin Types / Data Types
+* Armour File Format
