@@ -12,7 +12,7 @@
 * [Skin Unlock](Items#)
 * [Linking Tool](Items#)
 * [Gift Sack](Items#)
-* [Armour Container](Items#Armour Container)
+* [Armour Container](Items#Armour-Container)
 * [Painting Tools](Items#painting-tools)
   * ![Paintbrush](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/paintbrush.png) [Paintbrush](Painting-Tools#paintbrush)
   * ![Paint Roller](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/paint-roller.png) [Paint Roller](Painting-Tools#paint-roller)
