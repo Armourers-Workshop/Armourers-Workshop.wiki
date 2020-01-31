@@ -8,7 +8,7 @@
 * Dye System
 * [Commands](Commands)
 * [Change Log](Change-Log)
-## Blocks
+## [Blocks](Blocks)
 * Armourer
 * ~~Mini Armourer~~
 * Skin Library
