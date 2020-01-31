@@ -6,6 +6,8 @@
 * Tips & Tricks
 * Wardrobe
 * Dye System
+* [Commands](Commands)
+* [Change Log](Change-Log)
 ## Blocks
 * Armourer
 * ~~Mini Armourer~~
@@ -48,8 +50,6 @@
   * [~~Paintball Gun~~](Items#paintball-gun)
   * [~~Palette~~](Items#palette)
 ## Miscellaneous
-* [Commands](Commands)
-* [Change Log](Change-Log)
 * Configuration File
 * Mod Compatibility
 * [Data Types](Data-Types)
