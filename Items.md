@@ -1,4 +1,5 @@
 # Contents
+* [Skin](#skin)
 * [Painting Tools](#paintbrush)
   * [Paintbrush](#paintbrush)
   * [Paint Roller](#paint-roller)
@@ -11,7 +12,7 @@
   * [Blending Tool](#blending-tool)
   * [~~Paintball Gun~~](#paintball-gun)
   * [~~Palette~~](#palette)
-* [Skin](#skin)
+## Skin
 # Painting Tools
 ## Paintbrush
 ![Paintbrush](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/paintbrush.png)
@@ -25,5 +26,3 @@
 ## Blending Tool
 ## ~~Paintball Gun~~
 ## ~~Palette~~
-
-## Skin
