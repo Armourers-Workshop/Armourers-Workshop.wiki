@@ -1,5 +1,6 @@
 # Contents
 * [Skin](Items#skin)
+* Skin Template
 * Block Marker
 * Mannequin Tool
 * Wand Of Style
