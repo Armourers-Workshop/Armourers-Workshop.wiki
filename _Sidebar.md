@@ -48,9 +48,9 @@
   * [~~Paintball Gun~~](Items#paintball-gun)
   * [~~Palette~~](Items#palette)
 ## Miscellaneous
-* [Change Log](Change-Log)
 * [Commands](Commands)
+* [Change Log](Change-Log)
 * Configuration File
 * Mod Compatibility
 * [Data Types](Data-Types)
-* Armour File Format
+* [Armour File Format](Armour-File-Format)
