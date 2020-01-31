@@ -17,6 +17,7 @@
 ## Paintbrush
 ![Paintbrush](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/paintbrush.png)
 ## Paint Roller
+![Paint Roller](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/paint-roller.png)
 ## Colour Picker
 ## Burn Tool
 ## Dodge Tool
