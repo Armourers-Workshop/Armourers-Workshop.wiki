@@ -35,6 +35,7 @@
 ## Wand Of Style
 ## Soap
 ## Dye Bottle
+The dye bottle can be used to recolor sections of dyeable armor as well as recolor every item worn on a player.  In order to function, the dye bottle must be given a color of Normal type (using a Dye type will not work) in a [Colour Picker](Items#colour-picker).  After giving the dye bottle a color, it can then be used in the Dye Table to recolor a specific item, or placed in the appropriate dye slot on a player's wardrobe to recolor all worn items of a specific dye slot to that color.
 ## Guide Book
 ## Armourers Hammer
 ## Debug Tool
