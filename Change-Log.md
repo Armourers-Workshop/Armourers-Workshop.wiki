@@ -8,6 +8,7 @@
 * Changed
   * Updated ko_KR.lang file. (M_H_Berre)
   * Slim weapons for slim arms! (will maybe change this back)
+  * Moved painting tools into their own creative tab.
 * Fixed
   * Mod compatibility add-ons always being loaded.
   * Fixed strange wardrobe layout if entity did not have outfit slots.
@@ -21,6 +22,7 @@
   * Fixed crash when trying to cast some modded mob renderers to vanilla ones.
   * Fixed setUnlockedWardrobeSlots command limited being 8 and not 10 slots.
   * Fixed z fighting on held item rendering.
+  * Fixed outfits sometimes having paint data on all parts.
 
 
 ## Build 1.12.2-0.49.1
