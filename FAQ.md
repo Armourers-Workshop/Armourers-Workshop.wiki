@@ -37,7 +37,7 @@
 **A:** Make sure your launcher uses latest Java as well!
 
 **Q:** I still don't get it!<br/>
-**A:** Maybe <a href="https://www.youtube.com/watch?v=xZfaXHulmKo" target="_blank" rel="noopener noreferrer">this video guide</a> will help you.
+**A:** Maybe <a href="https://www.youtube.com/watch?v=xZfaXHulmKo" target="_blank">this video guide</a> will help you.
 
 **Q:** I installed some shaders and my player model's parts with AW armour disappeared.<br/>
 **A:** Try changing `skinTextureRenderOverride` parameter in client.cfg under debug section.
