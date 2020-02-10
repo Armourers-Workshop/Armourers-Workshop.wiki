@@ -3,6 +3,8 @@
 ## Development (coming in next build)
 * Added
   * Added skin support for Haunted Astolfo Bean Plushie mod.
+  * Added support for Real First Person 2 mod.
+  * Added wand of style support for Overlord Skeleton Warrior & Converted Skeleton.
   * Added andrew0030 to the contributors list.
   * Added RPG mod command system and added setColour command. `/armourers wardrobe setColour <player> <colour type> <colour>`
 * Changed
