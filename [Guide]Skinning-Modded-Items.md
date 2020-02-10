@@ -1,4 +1,3 @@
-Stub - Unfinished page.
 # Contents
 * [Intro](#Intro)
 * [1.12.2](#1122)
@@ -14,4 +13,12 @@ Type `/armourers setItemSkinnable <skintype> remove` while holding the item to b
 
 `<skintype>` See [Data Types > Skin Types](Data-Types#skin-types) for valid values.
 # 1.7.10
+Stub - Unfinished.
 
+`<minecraft instance>\config\armourersWorkshop\overrides.cfg`
+
+`<skintype>:<modid>:<itemname>`
+
+Examples:<br/>
+`sword:minecraft:diamond_sword`<br/>
+`pickaxe:minecraft:iron_pickaxe`<br/>
