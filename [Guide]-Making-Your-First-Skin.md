@@ -1,0 +1,4 @@
+<p>1. Start by placing down the armourer block.<br /> <img src="http://plushie.moe/projects/armourers_workshop/images/build-1.png" alt="" width="" height="" /></p>
+<p>2. Build your skin in-world using skin cubes.<br /> <img src="http://plushie.moe/projects/armourers_workshop/images/build-2.png" alt="" width="" height="" /></p>
+<p>3. Colour it using the colouring tools.<br /> <img src="http://plushie.moe/projects/armourers_workshop/images/build-3.png" alt="" width="" height="" /></p>
+<p>4. Admire your new look!<br /> <img src="http://plushie.moe/projects/armourers_workshop/images/build-4.png" alt="" width="" height="" /></p>
