@@ -7,7 +7,11 @@ Stub - Unfinished page.
 # Intro
 
 # 1.12.2
-While holding the item to be marked as skinnable type `/armourers setItemSkinnable <skintype> add`
-`<skintype>` See [Data Types#Skin Types](Data-Types#skin-types) for valid values.
+Type `/armourers setItemSkinnable <skintype> add` while holding the item to be marked as skinnable.
+
+
+Type `/armourers setItemSkinnable <skintype> remove` while holding the item to be unmarked as skinnable.
+
+`<skintype>` See [Data Types > Skin Types](Data-Types#skin-types) for valid values.
 # 1.7.10
 
