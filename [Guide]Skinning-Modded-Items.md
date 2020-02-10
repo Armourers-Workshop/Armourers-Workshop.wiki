@@ -8,6 +8,6 @@ Stub - Unfinished page.
 
 # 1.12.2
 While holding the item to be marked as skinnable type `/armourers setItemSkinnable <skintype> add`
-`<skintype>` See [Data Types](Data-Types) for valid values.
+`<skintype>` See [Data Types#Skin Types](Data-Types#skin-types) for valid values.
 # 1.7.10
 
