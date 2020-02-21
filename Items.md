@@ -52,6 +52,7 @@ The dye bottle can be used to recolor sections of dyeable armor as well as recol
 ## Colour Noise Tool
 ## Shade Noise Tool
 ## Hue Tool
+The Hue tool has some very important options that make it functionally different than the paintbrush. Namely, it has the option to toggle whether the color that the Hue Tool was assigned to affect the overall color, overall hue, overall brightness, or paint type.  Each setting can be individually toggled.  One immediate use of the Hue Tool is to quickly mark sections of a skin as dyeable without affecting the paint color whatsoever by simply toggling off the first three options.  The marked sections will retain their shading and hue when dyed a different color.
 ## Blending Tool
 ## ~~Paintball Gun~~
 ## ~~Palette~~
