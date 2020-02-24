@@ -1,4 +1,3 @@
-Armour file format
 # Main File
 | Data Type | Name | Example | Note |
 | --- | --- | ---: | --- |
