@@ -2,8 +2,8 @@
 * [Skin Types](Data-Types#Skin-Types)
 * [Paint Types](Data-Types#Paint-Types)
 # Skin Types
-| Name | Registry Name |
-| --- | --- | 
+| Name | Registry Name | Note |
+| --- | --- | --- |
 | head  | armourers:head |
 | chest | armourers:chest |
 | legs | armourers:legs |
@@ -21,10 +21,11 @@
 | part | armourers:part |
 | outfit | armourers:outfit |
 | unknown | armourers:unknown |
+| ~~skirt~~ | armourers:skirt| no longer used, merged into legs skin |
 
 # Paint Types
-| ID | Name |
-| --- | --- |
+| ID | Name | Note |
+| --- | --- | --- |
 | 0 | normal |
 | 1 | dye_1 |
 | 2 | dye_2 |
