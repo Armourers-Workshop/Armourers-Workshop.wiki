@@ -1,6 +1,8 @@
 # Contents
 * [Skin Types](Data-Types#Skin-Types)
 * [Paint Types](Data-Types#Paint-Types)
+* [Cube Types](Data-Types#Cube-Types)
+
 # Skin Types
 | Name | Registry Name | Note |
 | --- | --- | --- |
@@ -47,3 +49,11 @@
 | 253 | skin |
 | 254 | hair |
 | 255 | none |
+
+# Cube Types
+| ID | Name |
+| --- | --- |
+| 0 | normal |
+| 1 | glowing |
+| 2 | glass |
+| 3 | glass glowing |
