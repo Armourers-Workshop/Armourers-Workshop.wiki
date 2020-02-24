@@ -4,9 +4,9 @@
 * [Cube Types](Data-Types#Cube-Types)
 
 # Skin Types
-| Name | Registry Name | Note |
-| --- | --- | --- |
-| head  | armourers:head |
+| Name | Registry Name | Note | Parts |
+| --- | --- | --- | --- |
+| head  | armourers:head | | base |
 | chest | armourers:chest |
 | legs | armourers:legs |
 | feet | armourers:feet |
