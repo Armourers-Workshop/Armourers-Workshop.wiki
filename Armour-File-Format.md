@@ -7,7 +7,7 @@
 | properties | skin properties | see below for formatting |
 | ascii-string | properties footer | PROPS-END |
 | ascii-string | skin type header | TYPE-START |
-| utf8-string | skin type registry name | "armourers:head" | see [skin types](Data-Types#skin-types) |
+| utf8-string | skin type registry name | armourers:head | see [skin types](Data-Types#skin-types) |
 | ascii-string | skin type footer | TYPE-END |
 | ascii-string | skin paint header | PAINT-START |
 | boolean | have paint | true |
