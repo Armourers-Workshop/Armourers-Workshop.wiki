@@ -12,18 +12,25 @@ shovel
 hoe
 ```
 # Paint Types
-```
-normal
-dye_1
-dye_2
-dye_3
-dye_4
-dye_5
-dye_6
-dye_7
-dye_8
-skin
-hair
-eye
-misc
-```
+| ID | Name |
+| --- | --- |
+| 0 | normal |
+| 1 | dye_1 |
+| 2 | dye_2 |
+| 3 | dye_3 |
+| 4 | dye_4 |
+| 5 | dye_5 |
+| 6 | dye_6 |
+| 7 | dye_7 |
+| 8 | dye_8 |
+| 104 | rainbow |
+| 105 | pulse_1 |
+| 106 | pulse_2 |
+| 107 | texture |
+| 108 | flicker_1 |
+| 109 | flicker_2 |
+| 251 | eye |
+| 252 | misc |
+| 253 | skin |
+| 254 | hair |
+| 255 | none |
