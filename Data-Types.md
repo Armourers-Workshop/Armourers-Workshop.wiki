@@ -24,8 +24,8 @@
 | ~~skirt~~ | armourers:skirt| no longer used, merged into legs skin |
 
 # Paint Types
-| ID | Name | Note |
-| --- | --- | --- |
+| ID | Name |
+| --- | --- |
 | 0 | normal |
 | 1 | dye_1 |
 | 2 | dye_2 |
