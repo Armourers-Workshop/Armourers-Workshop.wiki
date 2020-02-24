@@ -1,3 +1,8 @@
+# Info
+Please remember java uses big endian byte order!
+
+All strings start with an unsigned short that holds the string length in bytes.
+
 # Main File
 | Data Type | Name | Example | Note |
 | --- | --- | ---: | --- |
@@ -50,7 +55,3 @@
 | byte | z | 0 |
 | byte | face | 0 |
 | ascii-string| skin part footer| PART-END |
-
-Please remember java uses big endian byte order!
-
-All strings start with an unsigned short that holds the string length in bytes.
