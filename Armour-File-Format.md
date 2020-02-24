@@ -11,7 +11,7 @@
 | ascii-string | skin type footer | TYPE-END |
 | ascii-string | skin paint header | PAINT-START |
 | boolean | have paint | true |
-| 2048*int<br/>*only if have paint was true* | rgbt pixel data | true | first 3 bytes are rbg last byte is for paint type |
+| 2048*int<br/>*only if have paint was true* | rgbt pixel data | true | first 3 bytes are rbg last byte is for [paint type](Data-Types#paint-types) |
 | ascii-string | skin paint footer | PAINT-END |
 | int | skin parts count | 3 |
 | for each skin part |
@@ -34,7 +34,7 @@
 | ascii-string | skin part registry name | "armourers:legs.left" |
 | int | skin cubes count | 500 |
 | for each skin cube |
-| byte | cube id | 0 | 0 = normal, 1 = glowing, 2 = glass, 3 = glassGlowing |
+| byte | cube id | 0 | see [cube types](Data-Types#cube-types) |
 | byte | x | 0 | x position relative to part origin
 | byte | y | 0 | y position relative to part origin
 | byte | z | 0 | z position relative to part origin
