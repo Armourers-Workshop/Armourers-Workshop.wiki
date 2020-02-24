@@ -20,7 +20,7 @@
 | block | armourers:block |
 | part | armourers:part |
 | outfit | armourers:outfit |
-| unknown | armourers:unknown |
+| unknown | armourers:unknown | fallback if skin type is not found |
 | ~~skirt~~ | armourers:skirt| no longer used, merged into legs skin |
 
 # Paint Types
