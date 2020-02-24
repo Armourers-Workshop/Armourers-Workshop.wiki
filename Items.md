@@ -1,5 +1,5 @@
 # Contents
-* [![Skin](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/skin/template-block.png) Skin](Items#skin)
+* [![Skin](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/skin/template-head.png) Skin](Items#skin)
 * [![](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/template-blank.png) Skin Template](Items#Skin-Template)
 * [![](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/block-marker.png) Block Marker](Items#Block-Marker)
 * [![](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/mannequin-tool.png) Mannequin Tool](Items#Mannequin-Tool)
