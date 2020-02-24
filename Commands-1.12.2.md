@@ -1,7 +1,7 @@
 Stub - Unfinished Page
 # Contents
 * [Info](Commands#Info)
-* [Bank](Commands#Commands)
+* [Commands](Commands#Commands)
 
 # Info
 Commands can run with the prefix `/armourers`.<br/><br/>
