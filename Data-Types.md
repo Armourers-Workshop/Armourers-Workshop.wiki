@@ -13,7 +13,7 @@
 | wings | armourers:wings | | leftWing, rightWing |
 | sword | armourers:sword | | base |
 | shield | armourers:shield | | base |
-| bow | armourers:bow | | frame1, frame2, frame 3|
+| bow | armourers:bow | | frame1, frame2, frame3|
 | pickaxe | armourers:pickaxe | | base |
 | axe | armourers:axe | | base |
 | shovel | armourers:shovel | | base |
