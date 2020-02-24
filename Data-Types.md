@@ -7,21 +7,21 @@
 | Name | Registry Name | Note | Parts |
 | --- | --- | --- | --- |
 | head  | armourers:head | | base |
-| chest | armourers:chest |
-| legs | armourers:legs |
-| feet | armourers:feet |
-| wings | armourers:wings |
-| sword | armourers:sword |
-| shield | armourers:shield |
-| bow | armourers:bow |
-| pickaxe | armourers:pickaxe |
-| axe | armourers:axe |
-| shovel | armourers:shovel |
-| hoe | armourers:hoe |
-| item | armourers:item |
-| block | armourers:block |
-| part | armourers:part |
-| outfit | armourers:outfit |
+| chest | armourers:chest | | base, leftArm, rightArm |
+| legs | armourers:legs | | leftLeg, rightLeg, skirt |
+| feet | armourers:feet | | leftFoot, rightFoot |
+| wings | armourers:wings | | leftWing, rightWing |
+| sword | armourers:sword | | base |
+| shield | armourers:shield | | base |
+| bow | armourers:bow | | frame1, frame2, frame 3|
+| pickaxe | armourers:pickaxe | | base |
+| axe | armourers:axe | | base |
+| shovel | armourers:shovel | | base |
+| hoe | armourers:hoe | | base |
+| item | armourers:item | | base |
+| block | armourers:block | | base, multiblock |
+| part | armourers:part | | base |
+| outfit | armourers:outfit | | *all armour and wing parts* |
 | unknown | armourers:unknown | fallback if skin type is not found |
 | ~~skirt~~ | armourers:skirt | no longer used, merged into legs skin |
 | ~~arrow~~ | armourers:arrow | no longer used, merged into bow skin |
