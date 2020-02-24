@@ -43,12 +43,12 @@
   * [![Colour Picker](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/colour-picker.png) Colour Picker](Items#colour-picker)
   * [![Burn Tool](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/burn-tool.png) Burn Tool](Items#burn-tool)
   * [![Dodge Tool](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/dodge-tool.png) Dodge Tool](Items#dodge-tool)
-  * [![Colour Noise Tool](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/colour-noise-tool.png) Colour Noise Tool](Items#colour-noise-tool)
-  * [![Shade Noise Tool](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/shade-noise-tool.png) Shade Noise Tool](Items#shade-noise-tool)
+  * [![Colour Noise Tool](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/colour-noise-tool.png) Colour Noise](Items#colour-noise-tool)
+  * [![Shade Noise Tool](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/shade-noise-tool.png) Shade Noise](Items#shade-noise-tool)
   * [![Hue Tool](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/hue-tool.png) Hue Tool](Items#hue-tool)
   * [![Blending Tool](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/blend-tool.png) Blending Tool](Items#blending-tool)
-  * [~~Paintball Gun~~](Items#paintball-gun)
-  * [~~Palette~~](Items#palette)
+  * [![Paintball Gun](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/paintball-gun.png) ~~Paintball Gun~~](Items#paintball-gun)
+  * [![Palette](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/palette.png) ~~Palette~~](Items#palette)
 ## Miscellaneous
 * Configuration File
 * Mod Compatibility
