@@ -25,13 +25,13 @@
 | for each property |
 | utf8-string | property key | authorName
 | byte | data type | 0 | 0 = string, 1 = int, 2 = double, 3 = boolean
-| type from last byte| property value | "RiskyKen" |
+| type from last byte| property value | RiskyKen |
 
 # Skin Part
 | Data Type | Name | Example | Note |
 | --- | --- | ---: | --- |
-| ascii-string | skin part header | "PART-START" |
-| ascii-string | skin part registry name | "armourers:legs.left" |
+| ascii-string | skin part header | PART-START |
+| ascii-string | skin part registry name | armourers:legs.left |
 | int | skin cubes count | 500 |
 | for each skin cube |
 | byte | cube id | 0 | see [cube types](Data-Types#cube-types) |
@@ -49,7 +49,7 @@
 | byte | y | 0 |
 | byte | z | 0 |
 | byte | face | 0 |
-| ascii-string| skin part footer| "PART-END" |
+| ascii-string| skin part footer| PART-END |
 
 Please remember java uses big endian byte order!
 
