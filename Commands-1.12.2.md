@@ -1,5 +1,15 @@
-Commands can run with the prefix `/armourers`.
-  
+Stub - Unfinished Page
+# Contents
+* [Info](Commands#Info)
+* [Bank](Commands#Commands)
+
+# Info
+Commands can run with the prefix `/armourers`.<br/><br/>
+Commands parameters with angle brackets **<>** are required.<br/>
+Commands parameters with square brackets **[]** are optional.<br/>
+Commands parameters with vertical bars **|** show command options.
+
+# Commands
 #### Admin Panel  
 **Usage:** `/armourers adminPanel`  
 **Result:** Opens the admin panel.  
