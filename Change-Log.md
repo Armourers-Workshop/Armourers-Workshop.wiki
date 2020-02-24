@@ -7,10 +7,14 @@
   * Added wand of style support for Overlord Skeleton Warrior & Converted Skeleton.
   * Added andrew0030 to the contributors list.
   * Added RPG mod command system and added setColour command. `/armourers wardrobe setColour <player> <colour type> <colour>`
+  * Allowed clearing set colour in the wardrobe.
+  * Added contributor ring for DoomRater.
 * Changed
   * Updated ko_KR.lang file. (M_H_Berre)
   * Slim weapons for slim arms! (will maybe change this back)
   * Moved painting tools into their own creative tab.
+  * Added new wardrobe button art. (andrew0030)
+  * Better error handling when joining the global library beta.
 * Fixed
   * Mod compatibility add-ons always being loaded.
   * Fixed strange wardrobe layout if entity did not have outfit slots.
@@ -23,8 +27,15 @@
   * Fixed crash when touching a mannequin with an invalid game profile.
   * Fixed crash when trying to cast some modded mob renderers to vanilla ones.
   * Fixed setUnlockedWardrobeSlots command limited being 8 and not 10 slots.
-  * Fixed z fighting on held item rendering.
+  * Fixed z-fighting on held item rendering.
   * Fixed outfits sometimes having paint data on all parts.
+  * Fixed potential crash when shift clicking in the colour mixer.
+  * Fixed texture paint not showing on skinned armour.
+  * Fixed bug in the global library that was causing users to be re-authenticate more often that then should.
+  * Fixed global library icons being offset.
+* Refactor
+  * Switch most GUI to a new GUI backend system.
+  * Reworked most of the global library IO into task classes.
 
 
 ## Build 1.12.2-0.49.1
