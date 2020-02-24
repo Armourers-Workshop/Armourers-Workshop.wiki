@@ -1,19 +1,24 @@
 Armour file format
+
+| Data Type | Name | Example | Note |
+| --- | --- | ---: | --- |
+| int | file version | 13
+| ascii-string | skin header | AW-SKIN-START |
+| ascii-string | properties header | PROPS-START |
+| properties | skin properties | see below for formatting |
+| ascii-string | properties footer | PROPS-END |
+| ascii-string | skin type header | TYPE-START |
+| utf8-string | skin type registry name | "armourers:head" |
+| ascii-string | skin type footer | TYPE-END |
+| ascii-string | skin paint header | PAINT-START |
+| boolean | have paint | true |
+| 2048*int<br/>*only if have paint was true* | rgbt pixel data | true | first 3 bytes are rbg last byte is for paint type |
+| ascii-string | skin paint footer | PAINT-END |
+| int | skin parts count | 3 |
+| skin-part<br/>*for each skin part count* | skin part | see below for formatting |
+| ascii-string | skin footer | AW-SKIN-END |
 ```
-------Skin File------
-int				file version			current version is 13
-ascii-string			skin header			should read "AW-SKIN-START"
-ascii-string			properties header		should read "PROPS-START"
-Skin poperties see below
-ascii-string			properties footer		should read "PROPS-END"
-ascii-string			skin type header		should read "TYPE-START"
-utf8-string			skin type registry name		should be something like "armourers:head"
-ascii-string			skin type footer		should read "TYPE-END"
-ascii-string			skin paint header		should read "PAINT-START"
-boolean				have paint
-if have paint was true
-	2048*int 		rgbt pixel data			first 3 bytes are rbg last byte is for paint type
-ascii-string			skin paint footer		should read "PAINT-END"
+
 int				number of skin parts
 for each skin part
 	Skin part see below
