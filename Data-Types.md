@@ -21,7 +21,8 @@
 | part | armourers:part |
 | outfit | armourers:outfit |
 | unknown | armourers:unknown | fallback if skin type is not found |
-| ~~skirt~~ | armourers:skirt| no longer used, merged into legs skin |
+| ~~skirt~~ | armourers:skirt | no longer used, merged into legs skin |
+| ~~arrow~~ | armourers:arrow | no longer used, merged into bow skin |
 
 # Paint Types
 | ID | Name |
