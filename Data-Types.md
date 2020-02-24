@@ -2,15 +2,26 @@
 * [Skin Types](Data-Types#Skin-Types)
 * [Paint Types](Data-Types#Paint-Types)
 # Skin Types
-```
-sword
-shield
-bow
-pickaxe
-axe
-shovel
-hoe
-```
+| Name | Registry Name |
+| --- | --- | 
+| head  | armourers:head |
+| chest | armourers:chest |
+| legs | armourers:legs |
+| feet | armourers:feet |
+| wings | armourers:wings |
+| sword | armourers:sword |
+| shield | armourers:shield |
+| bow | armourers:bow |
+| pickaxe | armourers:pickaxe |
+| axe | armourers:axe |
+| shovel | armourers:shovel |
+| hoe | armourers:hoe |
+| item | armourers:item |
+| block | armourers:block |
+| part | armourers:part |
+| outfit | armourers:outfit |
+| unknown | armourers:unknown |
+
 # Paint Types
 | ID | Name |
 | --- | --- |
