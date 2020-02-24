@@ -1,5 +1,5 @@
 Armour file format
-
+# Main File
 | Data Type | Name | Example | Note |
 | --- | --- | ---: | --- |
 | int | file version | 13
@@ -15,48 +15,43 @@ Armour file format
 | 2048*int<br/>*only if have paint was true* | rgbt pixel data | true | first 3 bytes are rbg last byte is for paint type |
 | ascii-string | skin paint footer | PAINT-END |
 | int | skin parts count | 3 |
-| skin-part<br/>*for each skin part count* | skin part | see below for formatting |
+| for each skin part |
+| skin-part | skin part | see below for formatting |
 | ascii-string | skin footer | AW-SKIN-END |
-```
 
-int				number of skin parts
-for each skin part
-	Skin part see below
-ascii-string			skin footer			should read "AW-SKIN-END"
----------------------
+# Skin Properties
+| Data Type | Name | Example | Note |
+| --- | --- | ---: | --- |
+| int | properties count | 3 |
+| for each property |
+| utf8-string | property key | authorName
+| byte | data type | 0 | 0 = string, 1 = int, 2 = double, 3 = boolean
+| type from last byte| property value | "RiskyKen" |
 
+# Skin Part
+| Data Type | Name | Example | Note |
+| --- | --- | ---: | --- |
+| ascii-string | skin part header | "PART-START" |
+| ascii-string | skin part registry name | "armourers:legs.left" |
+| int | skin cubes count | 500 |
+| for each skin cube |
+| byte | cube id | 0 | 0 = normal, 1 = glowing, 2 = glass, 3 = glassGlowing |
+| byte | x | 0 | x position relative to part origin
+| byte | y | 0 | y position relative to part origin
+| byte | z | 0 | z position relative to part origin
+| for each cube side | | | cubes have 6 sides! :open_mouth: |
+| byte | red | 0 |
+| byte | green | 0 |
+| byte | blue | 0 |
+| byte | paint type | 0 | see [paint types](Data-Types#paint-types) |
+| int | marker count | 1 |
+| for each marker |
+| byte | x | 0 |
+| byte | y | 0 |
+| byte | z | 0 |
+| byte | face | 0 |
+| ascii-string| skin part footer| "PART-END" |
 
----Skin Properties---
-int				properties count		number of properties to read
-for each property
-	utf8-string		property key
-	byte			data type			0 = string, 1 = int, 2 = double, 3 = boolean
-	type from last byte	property value
----------------------
-
-
-------Skin Part------
-ascii-string			skin part header		should read "PART-START"
-ascii-string			skin part registry name		should be something like "armourers:legs.left"
-int				number of skin cubes
-for each skin cube
-	byte			cube id				0 = normal, 1 = glowing, 2 = glass, 3 = glassGlowing
-	byte			x				x position relative to part origin
-	byte			y				y position relative to part origin
-	byte			z				z position relative to part origin
-	for each cube side (*6)
-		byte		red				red
-		byte		green				green
-		byte		blue				blue
-		byte		paint type			see
-int				number of markers
-for each markers
-	byte			x
-	byte			y
-	byte			z
-	byte			face
-ascii-string			skin part footer		should read "PART-END"
----------------------
-```
 Please remember java uses big endian byte order!
+
 All strings start with an unsigned short that holds the string length in bytes.
