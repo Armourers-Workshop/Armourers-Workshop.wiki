@@ -23,8 +23,8 @@
 | part | armourers:part | | base |
 | outfit | armourers:outfit | | *all armour and wing parts* |
 | unknown | armourers:unknown | fallback if skin type is not found |
-| ~~skirt~~ | armourers:skirt | no longer used, merged into legs skin | | base |
-| ~~arrow~~ | armourers:arrow | no longer used, merged into bow skin | | base |
+| ~~skirt~~ | armourers:skirt | no longer used, merged into legs skin | base |
+| ~~arrow~~ | armourers:arrow | no longer used, merged into bow skin | base |
 
 # Paint Types
 | ID | Name |
