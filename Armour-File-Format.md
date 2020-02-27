@@ -29,7 +29,7 @@ All strings start with an unsigned short that holds the string length in bytes.
 | int | properties count | 3 |
 | for each property |
 | utf8-string | property key | authorName
-| byte | data type | 0 | 0 = string, 1 = int, 2 = double, 3 = boolean
+| byte | data type | 0 | 0 = string (utf8), 1 = int, 2 = double, 3 = boolean
 | type from last byte| property value | RiskyKen |
 
 # Skin Part
