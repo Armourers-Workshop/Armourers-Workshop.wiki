@@ -16,6 +16,7 @@ Type `/armourers setItemSkinnable <skintype> remove` while holding the item to b
 Stub - Unfinished.
 
 Broken!!! ~~Type `/armourers setItemAsSkinnable` while holding the item to be marked as skinnable.~~
+
 `<minecraft instance>\config\armourersWorkshop\overrides.cfg`
 
 `<skintype>:<modid>:<itemname>`
