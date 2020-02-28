@@ -64,37 +64,37 @@
 The dye bottle can be used to recolor sections of dyeable armor as well as recolor every item worn on a player.  In order to function, the dye bottle must be given a color of Normal type (using a Dye type will not work) in a [Colour Mixer](Blocks#Colour-Mixer).  After giving the dye bottle a color, it can then be used in the [Dye Table](Blocks#Dye-Table) to recolor a specific item, or placed in the appropriate dye slot on a player's wardrobe to recolor all worn items of a specific dye slot to that color.<br/><br/>
 
 ## Guide Book
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/wand-of-style.png">
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/guide-book.png">
 
 <br/><br/>
 
 ## Armourers Hammer
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/wand-of-style.png">
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/armourers-hammer.png">
 
 <br/><br/>
 
 ## Debug Tool
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/wand-of-style.png">
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/debug-tool.png">
 
 <br/><br/>
 
 ## Skin Unlock
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/wand-of-style.png">
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/scroll-head.png">
 
 <br/><br/>
 
 ## Linking Tool
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/wand-of-style.png">
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/linking-tool.png">
 
 <br/><br/>
 
 ## Gift Sack
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/wand-of-style.png">
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/gift-sack.png">
 
 <br/><br/>
 
 ## Armour Container
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/wand-of-style.png">
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/armour-container.png">
 
 <br/><br/>
 
@@ -103,8 +103,8 @@ The dye bottle can be used to recolor sections of dyeable armor as well as recol
 
 <br/><br/>
 
-## ![Paintbrush](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/paintbrush.png) Paintbrush
-## ![Paint Roller](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/paint-roller.png) Paint Roller
+## Paintbrush
+## Paint Roller
 ## Colour Picker
 ## Burn Tool
 ## Dodge Tool
