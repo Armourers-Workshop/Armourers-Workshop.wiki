@@ -14,8 +14,8 @@
 * [![](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/gift-sack.png) Gift Sack](Items#Gift-Sack)
 * [![](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/armour-container.png) Armour Container](Items#Armour-Container)
 * [Painting Tools](Items#painting-tools)
-  * [![](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/paintbrush.png) Paintbrush](Items#-paintbrush)
-  * [![](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/paint-roller.png) Paint Roller](Items#-paint-roller)
+  * [![](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/paintbrush.png) Paintbrush](Items#paintbrush)
+  * [![](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/paint-roller.png) Paint Roller](Items#paint-roller)
   * [![](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/colour-picker.png) Colour Picker](Items#colour-picker)
   * [![](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/burn-tool.png) Burn Tool](Items#burn-tool)
   * [![](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/src/main/resources/assets/armourers_workshop/textures/items/dodge-tool.png) Dodge Tool](Items#dodge-tool)
@@ -135,7 +135,7 @@ The dye bottle can be used to recolor sections of dyeable armor as well as recol
 <br/><br/>
 
 ## Hue Tool
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/hue-tool.pngg">
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/hue-tool.png">
 
 The Hue tool has some very important options that make it functionally different than the paintbrush. Namely, it has the option to toggle whether the color that the Hue Tool was assigned to affect the overall color, overall hue, overall brightness, or paint type.  Each setting can be individually toggled.  One immediate use of the Hue Tool is to quickly mark sections of a skin as dyeable without affecting the paint color whatsoever by simply toggling off the first three options.  The marked sections will retain their shading and hue when dyed a different color.<br/><br/>
 
