@@ -105,13 +105,51 @@ The dye bottle can be used to recolor sections of dyeable armor as well as recol
 <br/><br/>
 
 ## Paint Roller
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/paint-roller.png">
+
+<br/><br/>
+
 ## Colour Picker
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/colour-picker.png">
+
+<br/><br/>
+
 ## Burn Tool
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/burn-tool.png">
+
+<br/><br/>
+
 ## Dodge Tool
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/dodge-tool.png">
+
+<br/><br/>
+
 ## Colour Noise Tool
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/colour-noise-tool.png">
+
+<br/><br/>
+
 ## Shade Noise Tool
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/shade-noise-tool.png">
+
+<br/><br/>
+
 ## Hue Tool
-The Hue tool has some very important options that make it functionally different than the paintbrush. Namely, it has the option to toggle whether the color that the Hue Tool was assigned to affect the overall color, overall hue, overall brightness, or paint type.  Each setting can be individually toggled.  One immediate use of the Hue Tool is to quickly mark sections of a skin as dyeable without affecting the paint color whatsoever by simply toggling off the first three options.  The marked sections will retain their shading and hue when dyed a different color.
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/hue-tool.pngg">
+
+The Hue tool has some very important options that make it functionally different than the paintbrush. Namely, it has the option to toggle whether the color that the Hue Tool was assigned to affect the overall color, overall hue, overall brightness, or paint type.  Each setting can be individually toggled.  One immediate use of the Hue Tool is to quickly mark sections of a skin as dyeable without affecting the paint color whatsoever by simply toggling off the first three options.  The marked sections will retain their shading and hue when dyed a different color.<br/><br/>
+
 ## Blending Tool
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/blend-tool.png">
+
+<br/><br/>
+
 ## ~~Paintball Gun~~
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/paintball-gun.png">
+
+<br/><br/>
+
 ## ~~Palette~~
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/palette.png">
+
+<br/><br/>
