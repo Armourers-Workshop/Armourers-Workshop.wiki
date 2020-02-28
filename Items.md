@@ -99,11 +99,11 @@ The dye bottle can be used to recolor sections of dyeable armor as well as recol
 <br/><br/>
 
 # Painting Tools
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/wand-of-style.png">
+## Paintbrush
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/paintbrush.png">
 
 <br/><br/>
 
-## Paintbrush
 ## Paint Roller
 ## Colour Picker
 ## Burn Tool
