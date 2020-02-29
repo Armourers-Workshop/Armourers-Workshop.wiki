@@ -23,8 +23,6 @@
   * [![](http://plushie.moe/projects/armourers_workshop/wiki/items/shade-noise-tool.png) Shade Noise](Items#shade-noise-tool)
   * [![](http://plushie.moe/projects/armourers_workshop/wiki/items/hue-tool.png) Hue Tool](Items#hue-tool)
   * [![](http://plushie.moe/projects/armourers_workshop/wiki/items/blend-tool.png) Blending Tool](Items#blending-tool)
-  * [![](http://plushie.moe/projects/armourers_workshop/wiki/items/paintball-gun.png) ~~Paintball Gun~~](Items#paintball-gun)
-  * [![](http://plushie.moe/projects/armourers_workshop/wiki/items/palette.png) ~~Palette~~](Items#palette)
 
 ***
 
@@ -141,15 +139,5 @@ The Hue tool has some very important options that make it functionally different
 
 ## Blending Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/blend-tool.png">
-
-Stub<br/><br/>
-
-## ~~Paintball Gun~~
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/paintball-gun.png">
-
-Stub<br/><br/>
-
-## ~~Palette~~
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/palette.png">
 
 Stub<br/><br/>
