@@ -11,7 +11,6 @@
 * [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/dye-table.png) Dye Table](Blocks#Dye-Table)
 * [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/hologram-projector.png) Hologram Projector](Blocks#Hologram-Projector)
 * [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/outfit-maker.png) Outfit Maker](Blocks#Outfit-Maker)
-* [~~![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/mini-armourer.png) Mini Armourer~~](Blocks#Mini-Armourer)
 # Blocks
 ## Armourer
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/armourer.png">
@@ -73,10 +72,5 @@ Stub<br/><br/>
 
 ## Outfit Maker
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/outfit-maker.png">
-
-Stub<br/><br/>
-
-## ~~Mini Armourer~~
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/mini-armourer.png">
 
 Stub<br/><br/>
