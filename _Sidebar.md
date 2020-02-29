@@ -54,3 +54,4 @@
 * Mod Compatibility
 * [Data Types](Data-Types)
 * [Armour File Format](Armour-File-Format)
+* [Legacy] (Legacy)
