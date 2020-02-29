@@ -6,7 +6,7 @@
 * [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/colour-mixer.png) Colour Mixer](Blocks#Colour-Mixer)
 * [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/mannequin.png) Mannequin](Blocks#Mannequin)
 * [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/mannequin.png) Doll](Blocks#Doll)
-* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/skinning-table.jpg) Skinning Table](Blocks#Skinning-Table)
+* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/skinning-table.png) Skinning Table](Blocks#Skinning-Table)
 * [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/skinnable.png) Skinnable](Blocks#Skinnable)
 * [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/dye-table.png) Dye Table](Blocks#Dye-Table)
 * [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/hologram-projector.png) Hologram Projector](Blocks#Hologram-Projector)
