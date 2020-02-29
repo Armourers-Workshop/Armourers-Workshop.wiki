@@ -47,8 +47,6 @@
   * [![](http://plushie.moe/projects/armourers_workshop/wiki/items/shade-noise-tool.png) Shade Noise](Items#shade-noise-tool)
   * [![](http://plushie.moe/projects/armourers_workshop/wiki/items/hue-tool.png) Hue Tool](Items#hue-tool)
   * [![](http://plushie.moe/projects/armourers_workshop/wiki/items/blend-tool.png) Blending Tool](Items#blending-tool)
-  * [![](http://plushie.moe/projects/armourers_workshop/wiki/items/paintball-gun.png) ~~Paintball Gun~~](Items#paintball-gun)
-  * [![](http://plushie.moe/projects/armourers_workshop/wiki/items/palette.png) ~~Palette~~](Items#palette)
 ## Miscellaneous
 * Configuration File
 * Mod Compatibility
