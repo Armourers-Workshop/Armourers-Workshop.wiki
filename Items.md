@@ -31,32 +31,32 @@
 ## Skin
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/template-head.png">
 
-<br/><br/>
+Stub<br/><br/>
 
 ## Skin Template
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/template-blank.png">
 
-<br/><br/>
+Stub<br/><br/>
 
 ## Block Marker
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/block-marker.png">
 
-<br/><br/>
+Stub<br/><br/>
 
 ## Mannequin Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/mannequin-tool.png">
 
-<br/><br/>
+Stub<br/><br/>
 
 ## Wand Of Style
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/wand-of-style.png">
 
-<br/><br/>
+Stub<br/><br/>
 
 ## Soap
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/soap.png">
 
-<br/><br/>
+Stub<br/><br/>
 
 ## Dye Bottle
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/dye-bottle.png">
@@ -66,73 +66,73 @@ The dye bottle can be used to recolor sections of dyeable armor as well as recol
 ## Guide Book
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/guide-book.png">
 
-<br/><br/>
+Stub<br/><br/>
 
 ## Armourers Hammer
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/armourers-hammer.png">
 
-<br/><br/>
+Stub<br/><br/>
 
 ## Debug Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/debug-tool.png">
 
-<br/><br/>
+Stub<br/><br/>
 
 ## Skin Unlock
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/scroll-head.png">
 
-<br/><br/>
+Stub<br/><br/>
 
 ## Linking Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/linking-tool.png">
 
-<br/><br/>
+Stub<br/><br/>
 
 ## Gift Sack
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/gift-sack.png">
 
-<br/><br/>
+Stub<br/><br/>
 
 ## Armour Container
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/armour-container.png">
 
-<br/><br/>
+Stub<br/><br/>
 
 # Painting Tools
 ## Paintbrush
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/paintbrush.png">
 
-<br/><br/>
+Stub<br/><br/>
 
 ## Paint Roller
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/paint-roller.png">
 
-<br/><br/>
+Stub<br/><br/>
 
 ## Colour Picker
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/colour-picker.png">
 
-<br/><br/>
+Stub<br/><br/>
 
 ## Burn Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/burn-tool.png">
 
-<br/><br/>
+Stub<br/><br/>
 
 ## Dodge Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/dodge-tool.png">
 
-<br/><br/>
+Stub<br/><br/>
 
 ## Colour Noise Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/colour-noise-tool.png">
 
-<br/><br/>
+Stub<br/><br/>
 
 ## Shade Noise Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/shade-noise-tool.png">
 
-<br/><br/>
+Stub<br/><br/>
 
 ## Hue Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/hue-tool.png">
@@ -142,14 +142,14 @@ The Hue tool has some very important options that make it functionally different
 ## Blending Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/blend-tool.png">
 
-<br/><br/>
+Stub<br/><br/>
 
 ## ~~Paintball Gun~~
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/paintball-gun.png">
 
-<br/><br/>
+Stub<br/><br/>
 
 ## ~~Palette~~
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/palette.png">
 
-<br/><br/>
+Stub<br/><br/>
