@@ -1,32 +1,32 @@
 Stub - Unfinished Page
 
 # Contents
-* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/armourer.jpg) Armourer](Blocks#Armourer)
-* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/skin-library.jpg) Skin Library](Blocks#Skin-Library)
-* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/global-skin-library.jpg) Global Skin Library](Blocks#Global-Skin-Library)
-* [Skin Cubes](Blocks#Skin-Cubes)
-* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/colour-mixer.jpg) Colour Mixer](Blocks#Colour-Mixer)
-* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/mannequin.jpg) Mannequin](Blocks#Mannequin)
-* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/mannequin.jpg) Doll](Blocks#Doll)
+* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/armourer.png) Armourer](Blocks#Armourer)
+* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/skin-library.png) Skin Library](Blocks#Skin-Library)
+* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/global-skin-library.png) Global Skin Library](Blocks#Global-Skin-Library)
+* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/skin-cube.png) Skin Cubes](Blocks#Skin-Cubes)
+* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/colour-mixer.png) Colour Mixer](Blocks#Colour-Mixer)
+* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/mannequin.png) Mannequin](Blocks#Mannequin)
+* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/mannequin.png) Doll](Blocks#Doll)
 * [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/skinning-table.jpg) Skinning Table](Blocks#Skinning-Table)
-* [Skinnable](Blocks#Skinnable)
-* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/dye-table.jpg) Dye Table](Blocks#Dye-Table)
-* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/hologram-projector.jpg) Hologram Projector](Blocks#Hologram-Projector)
-* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/outfit-maker.jpg) Outfit Maker](Blocks#Outfit-Maker)
-* [~~Mini Armourer~~](Blocks#Mini-Armourer)
+* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/skinnable.png) Skinnable](Blocks#Skinnable)
+* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/dye-table.png) Dye Table](Blocks#Dye-Table)
+* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/hologram-projector.png) Hologram Projector](Blocks#Hologram-Projector)
+* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/outfit-maker.png) Outfit Maker](Blocks#Outfit-Maker)
+* [~~![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/mini-armourer.png) Mini Armourer~~](Blocks#Mini-Armourer)
 # Blocks
 ## Armourer
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/armourer.jpg">
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/armourer.png">
 
 <br/><br/>
 
 ## Skin Library
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/skin-library.jpg">
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/skin-library.png">
 
 <br/><br/>
 
 ## Global Skin Library
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/global-skin-library.jpg">
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/global-skin-library.png">
 
 The Global Skin Library loads a list of skins that have been uploaded to the skin database.  There are lots and lots of pre-built designs to search through, and they can be downloaded to your private instance by clicking on one and hitting the download button.
 
@@ -34,41 +34,51 @@ This block is also where you can manage your uploaded constructs to the global d
 
 
 ## Skin Cubes
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/skin-cube.png">
+
+<br/><br/>
 
 ## Colour Mixer
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/colour-mixer.jpg">
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/colour-mixer.png">
 
 <br/><br/>
 
 ## Mannequin
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/mannequin.jpg">
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/mannequin.png">
 
 <br/><br/>
 
 ## Doll
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/mannequin.jpg">
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/mannequin.png">
 
 <br/><br/>
 
 ## Skinning Table
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/skinning-table.jpg">
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/skinning-table.png">
 
 <br/><br/>
 
 ## Skinnable
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/skinnable.png">
+
+<br/><br/>
+
 ## Dye Table
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/dye-table.jpg">
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/dye-table.png">
 
 <br/><br/>
 
 ## Hologram Projector
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/hologram-projector.jpg">
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/hologram-projector.png">
 
 <br/><br/>
 
 ## Outfit Maker
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/outfit-maker.jpg">
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/outfit-maker.png">
 
 <br/><br/>
 
 ## ~~Mini Armourer~~
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/mini-armourer.png">
+
+<br/><br/>
