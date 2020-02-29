@@ -49,7 +49,7 @@ This block is also where you can manage your uploaded constructs to the global d
 <br/><br/>
 
 ## Doll
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/mannequin.png">
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x32/mannequin.png">
 
 <br/><br/>
 
