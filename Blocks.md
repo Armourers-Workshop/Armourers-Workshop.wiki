@@ -16,12 +16,12 @@
 ## Armourer
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/armourer.png">
 
-Stub<br/>
+Stub<br/><br/>
 
 ## Skin Library
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/skin-library.png">
 
-Stub<br/>
+Stub<br/><br/>
 
 ## Global Skin Library
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/global-skin-library.png">
