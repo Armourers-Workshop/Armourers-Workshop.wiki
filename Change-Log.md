@@ -48,6 +48,7 @@
 * Refactor
   * Switch most GUI to a new GUI backend system.
   * Reworked most of the global library IO into task classes.
+  * Refactor of the mod blocks and item classes.
 * API
   * Re-enable API jar.
     * Capabilities
