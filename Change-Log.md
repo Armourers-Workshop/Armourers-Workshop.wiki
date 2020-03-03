@@ -9,12 +9,19 @@
   * Added RPG mod command system and added setColour command. `/armourers wardrobe setColour <player> <colour type> <colour>`
   * Allowed clearing set colour in the wardrobe.
   * Added contributor ring for DoomRater.
+  * Added dye numbers to wardrobe dye slots.
+  * Added new paint types misc 2, misc 3 and misc 4.
+  * Added contributor ring for NexusTheBrony.
+  * Added info screen to the global library.
 * Changed
   * Updated ko_KR.lang file. (M_H_Berre)
   * Slim weapons for slim arms! (will maybe change this back)
   * Moved painting tools into their own creative tab.
   * Added new wardrobe button art. (andrew0030)
   * Better error handling when joining the global library beta.
+  * Reworked wardrobe to have a larger colour palette & something else!
+  * Updated paint type markers texture. (NexusTheBrony)
+  * Reworked most of the global library layout to give the content more space.
 * Fixed
   * Mod compatibility add-ons always being loaded.
   * Fixed strange wardrobe layout if entity did not have outfit slots.
@@ -32,11 +39,21 @@
   * Fixed potential crash when shift clicking in the colour mixer.
   * Fixed texture paint not showing on skinned armour.
   * Fixed bug in the global library that was causing users to be re-authenticate more often that then should.
+  * Fixed global library search showing searching when no results are found.
   * Fixed global library icons being offset.
+  * Fixed some blocks rendering outside of the 16x icon size.
+  * Fixed dolls not not dropping when mined.
+  * Fixed pick block only working on half of the mannequin.
+  * Fixed mass error spam when removing mannequin or doll blocks.
 * Refactor
   * Switch most GUI to a new GUI backend system.
   * Reworked most of the global library IO into task classes.
-
+* API
+  * Re-enable API jar.
+    * Capabilities
+      * `IEntitySkinCapability` - Holds skin item stacks on entities.
+      * `IWardrobeCap` - Used to access extra wardrobe data that is not skin stacks.
+      * `IPlayerWardrobeCap` - Extents `IWardrobeCap` holds extra wardrobe data that is only for players.
 
 ## Build 1.12.2-0.49.1
 * Added
