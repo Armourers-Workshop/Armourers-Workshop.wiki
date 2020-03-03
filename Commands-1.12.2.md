@@ -45,11 +45,15 @@ Commands parameters with vertical bars **|** show command options.
 **Example:** Gives the library skin "official/Fez".  
 `/armourers giveSkin @p "official/Fez"`  
   
-**Example:** Gives the library skin "official/Fez" with white dye in the first dye slot.  
-`/armourers giveSkin @p "official/Fez" 1-#FFFFFF` or `/armourers giveSkin @p "official/Fez" 1-255,255,255`  
+**Example:** Gives the library skin "official/Fez" with white dye in the first dye slot.<br/>
+`/armourers giveSkin @p "official/Fez" 1-#FFFFFF`<br/>
+or<br/>
+`/armourers giveSkin @p "official/Fez" 1-255,255,255`
   
-**Example:** Gives the library skin "official/Fez" with white dye in the first dye slot and black dye in the second slot.  
-`/armourers giveSkin @p "official/Fez" 1-#FFFFFF 2-#000000` or `/armourers giveSkin @p "official/Fez" 1-255,255,255 2-0,0,0`  
+**Example:** Gives the library skin "official/Fez" with white dye in the first dye slot and black dye in the second slot.<br/>
+`/armourers giveSkin @p "official/Fez" 1-#FFFFFF 2-#000000`<br/>
+or<br/>
+`/armourers giveSkin @p "official/Fez" 1-255,255,255 2-0,0,0`  
   
 **Example:** Gives the library skin "official/Fez" with white dye of the type hair paint in the first dye slot.  
 `/armourers giveSkin @p "official/Fez" 1-#FFFFFF-hair` or `/armourers giveSkin @p "official/Fez" 1-255,255,255-hair`  
@@ -61,14 +65,20 @@ Commands parameters with vertical bars **|** show command options.
 **Example:** Sets the library skin "official/Fez" in the first wardrobe slot.  
 `/armourers setSkin @p 1 "official/Fez"`  
   
-**Example:** Sets the library skin "official/Fez" in the first wardrobe slot, with white dye in the first dye slot.  
-`/armourers setSkin @p 1 "official/Fez 1-#FFFFFF"` or `/armourers setSkin @p 1 "official/Fez" 1-255,255,255`  
+**Example:** Sets the library skin "official/Fez" in the first wardrobe slot, with white dye in the first dye slot.<br/>
+`/armourers setSkin @p 1 "official/Fez 1-#FFFFFF"`<br/>
+or<br/>
+`/armourers setSkin @p 1 "official/Fez" 1-255,255,255`  
   
-**Example:** Sets the library skin "official/Fez" in the first wardrobe slot, with white dye in the first dye slot and black dye in the second slot.  
-`/armourers setSkin @p 1 "official/Fez 1-#FFFFFF 2-#000000"` or `/armourers setSkin @p 1 "official/Fez" 1-255,255,255 2-0,0,0`  
+**Example:** Sets the library skin "official/Fez" in the first wardrobe slot, with white dye in the first dye slot and black dye in the second slot.<br/>
+`/armourers setSkin @p 1 "official/Fez 1-#FFFFFF 2-#000000"`<br/>
+or<br/>
+`/armourers setSkin @p 1 "official/Fez" 1-255,255,255 2-0,0,0`  
   
-**Example:** Sets the library skin "official/Fez" in the first wardrobe slot, with white dye of the type hair paint in the first dye slot.  
-`/armourers setSkin @p 1 "official/Fez" 1-#FFFFFF-hair` or `/armourers setSkin @p 1 "official/Fez" 1-255,255,255-hair`  
+**Example:** Sets the library skin "official/Fez" in the first wardrobe slot, with white dye of the type hair paint in the first dye slot.<br/>
+`/armourers setSkin @p 1 "official/Fez" 1-#FFFFFF-hair`<br/>
+or<br/>
+`/armourers setSkin @p 1 "official/Fez" 1-255,255,255-hair`  
   
 ####  Resync Wardrobe
 **Usage:** `/armourers resyncWardrobe <player>`  
