@@ -16,10 +16,10 @@ Commands parameters with vertical bars **|** show command options.
   * `clearSkin <player>`
   * `clearSkins <player> <skin type> <slot id>`
   * `exportSkin <format> "<file name>" [scale]`
-  * `giveSkin "<skin name>" <colour>`
+  * `giveSkin "<skin name>" [dye]`
   * `resyncWardrobe <player>`
   * `setItemSkinnable <skintype> <add|remove>`
-  * `setSkin <player> <slot id> "<skin name>"<colour>`
+  * `setSkin <player> <slot id> "<skin name>" [dye]`
   * `setUnlockedWardrobeSlots <player> <skin type> <amount 1-8>`
   * `setWardrobeOption setWardrobeOption <player> <option> <value>`
   * `wardrobe`
