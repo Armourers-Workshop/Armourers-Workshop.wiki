@@ -9,6 +9,22 @@ Commands parameters with angle brackets **<>** are required.<br/>
 Commands parameters with square brackets **[]** are optional.<br/>
 Commands parameters with vertical bars **|** show command options.
 
+# Overview
+* `armourers`
+  * `adminPanel`
+  * `clearModelCache <player>`
+  * `clearSkin <player>`
+  * `clearSkins <player> <skin type> <slot id>`
+  * `exportSkin <format> "<file name>" [scale]`
+  * `giveSkin "<skin name>" <colour>`
+  * `resyncWardrobe <player>`
+  * `setItemSkinnable <skintype> <add|remove>`
+  * `setSkin <player> <slot id> "<skin name>"<colour>`
+  * `setUnlockedWardrobeSlots <player> <skin type> <amount 1-8>`
+  * `setWardrobeOption setWardrobeOption <player> <option> <value>`
+  * `wardrobe`
+    * `setColour <player> <colour type> <colour>`
+
 # Commands
 #### Admin Panel  
 **Usage:** `/armourers adminPanel`  
