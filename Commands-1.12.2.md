@@ -39,7 +39,7 @@ Commands parameters with vertical bars **|** show command options.
 **Result:** Clears all skins from the players wardrobe.  
   
 ####  Give Skin  
-**Usage:** `/armourers giveSkin <player> "<skin name>" [<dyeIndex-R,G,B[-paintType]> | <dyeIndex-0xRRGGBB[-paintType>]]`  
+**Usage:** `/armourers giveSkin <player> "<skin name>" [dye]`  
 **Result:** Give a skin to the player.  
   
 **Example:** Gives the library skin "official/Fez".  
@@ -55,17 +55,17 @@ Commands parameters with vertical bars **|** show command options.
 `/armourers giveSkin @p "official/Fez" 1-#FFFFFF-hair` or `/armourers giveSkin @p "official/Fez" 1-255,255,255-hair`  
   
 ####  Set Skin  
-**Usage:** `/armourers setSkin <player> <slot id> "<skin name> [<dyeIndex-R,G,B[-paintType]> | <dyeIndex-0xRRGGBB[-paintType>]]"`  
+**Usage:** `/armourers setSkin <player> <slot id> "<skin name>" [dye]`  
 **Result:** Set a skin in the players wardrobe slot.  
   
 **Example:** Sets the library skin "official/Fez" in the first wardrobe slot.  
 `/armourers setSkin @p 1 "official/Fez"`  
   
 **Example:** Sets the library skin "official/Fez" in the first wardrobe slot, with white dye in the first dye slot.  
-`/armourers setSkin @p 1 "official/Fez 1-#FFFFFF"` or `/armourers setSkin @p 1 "official/Fez 1-255,255,255"`  
+`/armourers setSkin @p 1 "official/Fez 1-#FFFFFF"` or `/armourers setSkin @p 1 "official/Fez" 1-255,255,255`  
   
 **Example:** Sets the library skin "official/Fez" in the first wardrobe slot, with white dye in the first dye slot and black dye in the second slot.  
-`/armourers setSkin @p 1 "official/Fez 1-#FFFFFF 2-#000000"` or `/armourers setSkin @p 1 "official/Fez 1-255,255,255 2-0,0,0"`  
+`/armourers setSkin @p 1 "official/Fez 1-#FFFFFF 2-#000000"` or `/armourers setSkin @p 1 "official/Fez" 1-255,255,255 2-0,0,0`  
   
 **Example:** Sets the library skin "official/Fez" in the first wardrobe slot, with white dye of the type hair paint in the first dye slot.  
 `/armourers setSkin @p 1 "official/Fez" 1-#FFFFFF-hair` or `/armourers setSkin @p 1 "official/Fez" 1-255,255,255-hair`  
@@ -89,33 +89,24 @@ Commands parameters with vertical bars **|** show command options.
 **Usage:** `/armourers setWardrobeOption <player> <option> <value>`  
 **Result:**  
   
-#### Other  
-**Skin Types**  
-```
-sword
-shield
-bow
-pickaxe
-axe
-shovel
-hoe
-```
-**Paint Types**  
-```
-normal
-dye_1
-dye_2
-dye_3
-dye_4
-dye_5
-dye_6
-dye_7
-dye_8
-skin
-hair
-eye
-misc
-```
+## Dyes
+Dyes can be set 2 ways, with a hash `dyeIndex-0xRRGGBB[-paintType]` or as RGB `dyeIndex-R,G,B[-paintType]`
+
+**Hash**
+Here are some hash examples.
+`1-#000000` - Would set the 1st dye slot to black.
+`3-#FFFFFF-hair` - Would set the 3rd dye slot to white with the paint type hair.
+
+**RGB**
+Here are some RGB examples.
+1-0,0,0 - Would set the 1st dye slot to black.
+3-255,255,255-hair - Would set the 3rd dye slot to white with the paint type hair.
+
+**Use Examples**
+`/armourers giveSkin @p "official/Fez" 1-#FFFFFF-hair`<br/>
+`/armourers giveSkin @p "official/Fez" 1-255,255,255-hair`<br/>
+Both commands are giving the player a Fez skin with a white dye bottle in the first slot with the paint type hair.
+
 
 ## Spawning  
 #### Skins  
