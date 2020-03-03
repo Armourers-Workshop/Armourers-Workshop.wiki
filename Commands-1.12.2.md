@@ -93,16 +93,19 @@ Commands parameters with vertical bars **|** show command options.
 Dyes can be set 2 ways, with a hash `dyeIndex-0xRRGGBB[-paintType]` or as RGB `dyeIndex-R,G,B[-paintType]`
 
 **Hash**
+
 Here are some hash examples.<br/>
 `1-#000000` - Would set the 1st dye slot to black.<br/>
 `3-#FFFFFF-hair` - Would set the 3rd dye slot to white with the paint type hair.
 
 **RGB**
+
 Here are some RGB examples.<br/>
 `1-0,0,0` - Would set the 1st dye slot to black.<br/>
 `3-255,255,255-hair` - Would set the 3rd dye slot to white with the paint type hair.
 
-**Use Examples**<br/>
+**Use Examples**
+
 `/armourers giveSkin @p "official/Fez" 1-#FFFFFF-hair`<br/>
 `/armourers giveSkin @p "official/Fez" 1-255,255,255-hair`<br/>
 Both commands are giving the player a Fez skin with a white dye bottle in the first slot with the paint type hair.
