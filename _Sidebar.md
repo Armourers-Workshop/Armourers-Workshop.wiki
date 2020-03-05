@@ -5,7 +5,7 @@
 * [FAQ](FAQ)
 * Tips & Tricks
 * [Wardrobe](Wardrobe)
-* Dye System
+* [Dye System](Dye-System)
 * [Commands](Commands)
 * [Change Log](Change-Log)
 ## [Blocks](Blocks)
