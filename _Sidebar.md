@@ -4,7 +4,7 @@
 * [Guides](Guides)
 * [FAQ](FAQ)
 * Tips & Tricks
-* Wardrobe
+* [Wardrobe](Wardrobe)
 * Dye System
 * [Commands](Commands)
 * [Change Log](Change-Log)
