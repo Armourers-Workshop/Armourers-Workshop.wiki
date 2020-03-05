@@ -100,12 +100,11 @@ Stub<br/><br/>
 ## Paintbrush
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/paintbrush.png">
 
-Stub [Skin Cubes](Blocks#Skin-Cubes) [Colour Mixed](Blocks#Colour-Mixer)<br/>
-*tips*<br/>
+Stub<br/><br/><br/>
+**tips**<br/>
 *sneak right click in the air to open it's settings*<br/>
 *sneak right click on the [Colour Mixed](Blocks#Colour-Mixer) to quickly change the colour*<br/>
-*sneak right click on the [Armourer](Blocks#Armourer) to quickly paint all [Skin Cubes](Blocks#Skin-Cubes) in the building grid*<br/>
-<br/><br/>
+*sneak right click on the [Armourer](Blocks#Armourer) to quickly paint all [Skin Cubes](Blocks#Skin-Cubes) in the building grid*
 
 ## Paint Roller
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/paint-roller.png">
