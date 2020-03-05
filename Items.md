@@ -105,7 +105,7 @@ Stub<br/><br/>
 ## Paint Roller
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/paint-roller.png">
 
-Stub<br/><br/>
+Stub [Skin Cubes](Blocks#Skin-Cubes) [Colour Mixed](Blocks#Colour-Mixer) <br/><br/>
 
 ## Colour Picker
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/colour-picker.png">
