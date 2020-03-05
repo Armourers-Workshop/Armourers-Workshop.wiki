@@ -27,7 +27,7 @@
 ***
 
 ## Skin
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/template-head.png">
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/template-head.png">
 
 Stub<br/><br/>
 
