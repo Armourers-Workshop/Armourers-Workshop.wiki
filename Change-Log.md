@@ -22,6 +22,7 @@
   * Reworked wardrobe to have a larger colour palette & something else!
   * Updated paint type markers texture. (NexusTheBrony)
   * Reworked most of the global library layout to give the content more space.
+  * Change a lot of the skin IO logic and added auto skin recovery when a skin fails to load.
 * Fixed
   * Mod compatibility add-ons always being loaded.
   * Fixed strange wardrobe layout if entity did not have outfit slots.
@@ -45,10 +46,12 @@
   * Fixed dolls not not dropping when mined.
   * Fixed pick block only working on half of the mannequin.
   * Fixed mass error spam when removing mannequin or doll blocks.
+  * Fixed skins being eaten when right clicking them in the air.
 * Refactor
   * Switch most GUI to a new GUI backend system.
   * Reworked most of the global library IO into task classes.
   * Refactor of the mod blocks and item classes.
+  * Changed BipedRotations class to sore data in a less object spammy way!
 * API
   * Re-enable API jar.
     * Capabilities
