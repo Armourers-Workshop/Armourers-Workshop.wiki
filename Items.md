@@ -98,11 +98,12 @@ Stub<br/><br/>
 
 # Painting Tools
 ## Paintbrush
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/paintbrush.png">
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/paintbrush.png"> The paintbrush is the most basic painting tool use for created skins. To use the paintbrush first set it's colour with the [Colour Mixed](Blocks#Colour-Mixer), after that it can be used on [Skin Cubes](Blocks#Skin-Cubes) to change their colour. Sneak right clicking the paintbrush in the air will open it's settings.
 
-Stub<br/><br/><br/>
-***tips***<br/>
-*sneak right click in the air to open it's settings*<br/>
+***Settings***<br/>
+full block mode - Set if a full block should be painted or only 1 face.
+
+***Tips***<br/>
 *sneak right click on the [Colour Mixed](Blocks#Colour-Mixer) to quickly change the colour*<br/>
 *sneak right click on the [Armourer](Blocks#Armourer) to quickly paint all [Skin Cubes](Blocks#Skin-Cubes) in the building grid*
 
