@@ -3,7 +3,7 @@
 * [Home](Home)
 * [Guides](Guides)
 * [FAQ](FAQ)
-* Tips & Tricks
+* [Recipes](Recipes)
 * [Wardrobe](Wardrobe)
 * [Dye System](Dye-System)
 * [Commands](Commands)
