@@ -134,7 +134,7 @@ Stub
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/template-blank.png">
 <br/><br/><br/>
 
-Stub
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/items/template-blank.png)
 
 ## Block Marker
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/block-marker.png">
@@ -224,46 +224,46 @@ Stub
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/paint-roller.png">
 <br/><br/><br/>
 
-Stub
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/items/paint-roller.png)
 
 ## Colour Picker
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/colour-picker.png">
 <br/><br/><br/>
 
-Stub
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/items/colour-picker.png)
 
 ## Burn Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/burn-tool.png">
 <br/><br/><br/>
 
-Stub
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/items/burn-tool.png)
 
 ## Dodge Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/dodge-tool.png">
 <br/><br/><br/>
 
-Stub
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/items/dodge-tool.png)
 
 ## Colour Noise Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/colour-noise-tool.png">
 <br/><br/><br/>
 
-Stub
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/items/colour-noise-tool.png)
 
 ## Shade Noise Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/shade-noise-tool.png">
 <br/><br/><br/>
 
-Stub
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/items/shade-noise-tool.png)
 
 ## Hue Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/hue-tool.png">
 <br/><br/><br/>
 
-Stub
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/items/hue-tool.png)
 
 ## Blending Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/blend-tool.png">
 <br/><br/><br/>
 
-Stub
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/items/blend-tool.png)
