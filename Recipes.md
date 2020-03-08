@@ -212,12 +212,6 @@ Stub
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/paintbrush.png">
 <br/><br/><br/>
 
-Stub
-
-***Recipe***<br/>
-![](https://plushie.moe/projects/armourers_workshop/wiki/recipes/items/paintbrush.png)
-<br/><br/><br/>
-
 ![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/items/paintbrush.png)
 
 ## Paint Roller
