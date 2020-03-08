@@ -88,7 +88,7 @@ Glass Glowing<br/>
 
 ## Doll
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x32/mannequin.png">
-<br/><br/><br/>
+<br/><br/>
 
 Shhh it's a secret!!!
 
@@ -140,13 +140,13 @@ Stub
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/block-marker.png">
 <br/><br/><br/>
 
-Stub
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/items/block-marker.png)
 
 ## Mannequin Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/mannequin-tool.png">
 <br/><br/><br/>
 
-Stub
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/items/mannequin-tool.png)
 
 ## Wand Of Style
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/wand-of-style.png">
@@ -158,31 +158,31 @@ Stub
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/soap.png">
 <br/><br/><br/>
 
-Stub
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/items/soap.png)
 
 ## Dye Bottle
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/dye-bottle.png">
 <br/><br/><br/>
 
-Stub
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/items/dye-bottle.png)
 
 ## Guide Book
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/guide-book.png">
 <br/><br/><br/>
 
-Stub
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/items/guide-book.png)
 
 ## Armourers Hammer
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/armourers-hammer.png">
 <br/><br/><br/>
 
-Stub
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/items/armourers-hammer.png)
 
 ## Debug Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/debug-tool.png">
 <br/><br/><br/>
 
-Stub
+Creative mode only item.
 
 ## Skin Unlock
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/scroll-head.png">
@@ -193,7 +193,7 @@ Stub<br/><br/>
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/linking-tool.png">
 <br/><br/><br/>
 
-Stub
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/items/linking-tool.png)
 
 ## Gift Sack
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/gift-sack.png">
@@ -218,7 +218,7 @@ Stub
 ![](https://plushie.moe/projects/armourers_workshop/wiki/recipes/items/paintbrush.png)
 <br/><br/><br/>
 
-Stub
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/items/paintbrush.png)
 
 ## Paint Roller
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/paint-roller.png">
