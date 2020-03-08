@@ -1,4 +1,4 @@
-#Contents
+# Contents
 ## [Blocks](Recipes#Blocks)
 * [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/armourer.png) Armourer](Recipes#Armourer)
 * [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/skin-library.png) Skin Library](Recipes#Skin-Library)
