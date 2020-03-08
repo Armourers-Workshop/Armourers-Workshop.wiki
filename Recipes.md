@@ -42,7 +42,7 @@
 ## Armourer
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/armourer.png">
 
-NA<br/><br/>
+Creative mode only item.<br/><br/>
 
 ## Skin Library
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/skin-library.png">
@@ -60,7 +60,18 @@ NA<br/><br/>
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/skin-cube.png">
 <br/><br/><br/>
 
+Normal<br/>
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/blocks/skin-cube.png)
 
+Glass<br/>
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/blocks/skin-cube-glass.png)
+
+Glowing<br/>
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/blocks/skin-cube-glowing.png)
+
+Glass Glowing<br/>
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/blocks/skin-cube-glass-glowing-1.png)
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/blocks/skin-cube-glass-glowing-2.png)
 
 ## Colour Mixer
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/colour-mixer.png">
@@ -72,19 +83,19 @@ NA<br/><br/>
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/mannequin.png">
 <br/><br/><br/>
 
-Stub
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/blocks/mannequin.png)
 
 ## Doll
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x32/mannequin.png">
 <br/><br/><br/>
 
-Stub
+Shhh it's a secret!!!
 
 ## Skinning Table
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/skinning-table.png">
 <br/><br/><br/>
 
-Stub
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/blocks/skinning-table.png)
 
 ## Skinnable
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/skinnable.png">
@@ -96,13 +107,13 @@ Stub
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/dye-table.png">
 <br/><br/><br/>
 
-Stub
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/blocks/dye-table.png)
 
 ## Hologram Projector
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/hologram-projector.png">
 <br/><br/><br/>
 
-Stub
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/blocks/hologram-projector.png)
 
 ## Outfit Maker
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/outfit-maker.png">
