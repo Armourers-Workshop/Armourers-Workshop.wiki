@@ -41,8 +41,9 @@
 # Blocks
 ## Armourer
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/armourer.png">
+<br/><br/><br/>
 
-Creative mode only item.<br/><br/>
+Creative mode only item.
 
 ## Skin Library
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/skin-library.png">
