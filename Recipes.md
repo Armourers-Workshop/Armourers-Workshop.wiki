@@ -42,117 +42,135 @@
 ## Armourer
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/armourer.png">
 
-Stub<br/><br/>
+NA<br/><br/>
 
 ## Skin Library
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/skin-library.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/blocks/skin-library.png)<br/><br/>
 
 ## Global Skin Library
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/global-skin-library.png">
+<br/><br/><br/>
 
-The Global Skin Library loads a list of skins that have been uploaded to the skin database.  There are lots and lots of pre-built designs to search through, and they can be downloaded to your private instance by clicking on one and hitting the download button.
-
-This block is also where you can manage your uploaded constructs to the global database.  In order to upload something to the global database, you must first obtain a beta code (for now).  Details can be found in the Armourer's Workshop Discord.  Once you have a beta code, you can enter it into the Global Skin Library block and register your Minecraft username to the skin database.  **Be sure to only upload your own original creations**- if you are caught uploading other people's creations, disciplinary action will be taken including blacklisting you from uploading in the future.<br/><br/>
-
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/blocks/global-skin-library.png)
 
 ## Skin Cubes
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/skin-cube.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+
 
 ## Colour Mixer
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/colour-mixer.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+![](http://plushie.moe/projects/armourers_workshop/wiki/recipes/blocks/colour-mixer.png)
 
 ## Mannequin
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/mannequin.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Doll
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x32/mannequin.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Skinning Table
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/skinning-table.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Skinnable
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/skinnable.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Dye Table
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/dye-table.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Hologram Projector
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/hologram-projector.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Outfit Maker
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/blocks/x64/outfit-maker.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 # Items
 
 ## Skin
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/template-head.png?">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Skin Template
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/template-blank.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Block Marker
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/block-marker.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Mannequin Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/mannequin-tool.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Wand Of Style
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/wand-of-style.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Soap
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/soap.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Dye Bottle
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/dye-bottle.png">
+<br/><br/><br/>
 
-The dye bottle can be used to recolor sections of dyeable armor as well as recolor every item worn on a player.  In order to function, the dye bottle must be given a color of Normal type (using a Dye type will not work) in a [Colour Mixer](Blocks#Colour-Mixer).  After giving the dye bottle a color, it can then be used in the [Dye Table](Blocks#Dye-Table) to recolor a specific item, or placed in the appropriate dye slot on a player's wardrobe to recolor all worn items of a specific dye slot to that color.<br/><br/>
+Stub
 
 ## Guide Book
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/guide-book.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Armourers Hammer
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/armourers-hammer.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Debug Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/debug-tool.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Skin Unlock
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/scroll-head.png">
@@ -161,69 +179,79 @@ Stub<br/><br/>
 
 ## Linking Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/linking-tool.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Gift Sack
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/gift-sack.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Armour Container
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/armour-container.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 # Painting Tools
 ## Paintbrush
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/paintbrush.png"> The paintbrush is the most basic painting tool use to create skins. To use the paintbrush first set it's colour with the [Colour Mixed](Blocks#Colour-Mixer), after that it can be used on [Skin Cubes](Blocks#Skin-Cubes) to change their colour. Sneak right clicking the paintbrush in the air will open it's settings.
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/paintbrush.png">
+<br/><br/><br/>
 
-***Settings***
-* *full block mode - Set if a full block should be painted or only 1 face.*
-
-***Tips***
-* *sneak right click on the [Colour Mixed](Blocks#Colour-Mixer) to quickly change the colour*<br/>
-* *sneak right click on the [Armourer](Blocks#Armourer) to quickly paint all [Skin Cubes](Blocks#Skin-Cubes) in the building grid*
+Stub
 
 ***Recipe***<br/>
 ![](https://plushie.moe/projects/armourers_workshop/wiki/recipes/items/paintbrush.png)
+<br/><br/><br/>
+
+Stub
 
 ## Paint Roller
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/paint-roller.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Colour Picker
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/colour-picker.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Burn Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/burn-tool.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Dodge Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/dodge-tool.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Colour Noise Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/colour-noise-tool.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Shade Noise Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/shade-noise-tool.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
 
 ## Hue Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/hue-tool.png">
+<br/><br/><br/>
 
-The Hue tool has some very important options that make it functionally different than the paintbrush. Namely, it has the option to toggle whether the color that the Hue Tool was assigned to affect the overall color, overall hue, overall brightness, or paint type.  Each setting can be individually toggled.  One immediate use of the Hue Tool is to quickly mark sections of a skin as dyeable without affecting the paint color whatsoever by simply toggling off the first three options.  The marked sections will retain their shading and hue when dyed a different color.<br/><br/>
+Stub
 
 ## Blending Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/blend-tool.png">
+<br/><br/><br/>
 
-Stub<br/><br/>
+Stub
