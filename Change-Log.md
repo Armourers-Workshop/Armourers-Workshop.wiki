@@ -3,7 +3,7 @@
 ## Development (coming in next build)
 * Added
   * Mannequins 2.0 - *A full rewrite of mannequins from the ground up*
-    * Mannequins are now entities and can be placed at any location and not just the block grid.
+    * Mannequins are now entities and can be placed at any location not just the block grid.
     * Mannequins now use the same wardrobe system that players and other entities use.
     * Mannequins now support outfits.
     * Mannequins have been updated to use all the new special paint types that are available.
