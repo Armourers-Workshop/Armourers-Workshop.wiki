@@ -7,7 +7,7 @@
     * Mannequins now use the same wardrobe system that players and other entities use.
     * Mannequins now support outfits.
     * Mannequins have been updated to use all the new special paint types that are available.
-    * Mannequins not support dye bottles.
+    * Mannequins now support dye bottles.
   * Added skin support for Haunted Astolfo Bean Plushie mod.
   * Added support for Real First Person 2 mod.
   * Added wand of style support for Overlord Skeleton Warrior & Converted Skeleton.
