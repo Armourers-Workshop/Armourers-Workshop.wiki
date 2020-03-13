@@ -11,24 +11,25 @@
   * Added skin support for Haunted Astolfo Bean Plushie mod.
   * Added support for Real First Person 2 mod.
   * Added wand of style support for Overlord Skeleton Warrior & Converted Skeleton.
-  * Added andrew0030 to the contributors list.
-  * Added RPG mod command system and added setColour command. `/armourers wardrobe setColour <player> <colour type> <colour>`
+  * Added andrew0030, DoomRater, NexusTheBrony and Duvain_Feynorim to the contributors list.
+  * Added RPG mod command system and added setColour command.<br/>
+`/armourers wardrobe setColour <player> <colour type> <colour>`
   * Allowed clearing set colour in the wardrobe.
-  * Added contributor ring for DoomRater.
   * Added dye numbers to wardrobe dye slots.
   * Added new paint types misc 2, misc 3 and misc 4.
-  * Added contributor ring for NexusTheBrony.
   * Added info screen to the global library.
+  * Added new block model for the outfit maker. (Duvain_Feynorim)
 * Changed
   * Updated ko_KR.lang file. (M_H_Berre)
   * Slim weapons for slim arms! (will maybe change this back)
-  * Moved painting tools into their own creative tab.
+  * Moved painting and building tools into their own creative tab.
   * Added new wardrobe button art. (andrew0030)
   * Better error handling when joining the global library beta.
   * Reworked wardrobe to have a larger colour palette & something else!
   * Updated paint type markers texture. (NexusTheBrony)
   * Reworked most of the global library layout to give the content more space.
   * Change a lot of the skin IO logic and added auto skin recovery when a skin fails to load.
+  * Moved normal paint to the top of the colour mixer list.
 * Fixed
   * Mod compatibility add-ons always being loaded.
   * Fixed strange wardrobe layout if entity did not have outfit slots.
@@ -53,6 +54,10 @@
   * Fixed pick block only working on half of the mannequin.
   * Fixed mass error spam when removing mannequin or doll blocks.
   * Fixed skins being eaten when right clicking them in the air.
+  * Fixed some odd lighting with some skins.
+  * Fixed lighting issue in the global library.
+  * Added missing particle textures from most blocks.
+  * Fixed some block models trying to load invalid textures.
 * Refactor
   * Switch most GUI to a new GUI backend system.
   * Reworked most of the global library IO into task classes.
