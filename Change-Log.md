@@ -8,6 +8,8 @@
     * Mannequins now support outfits.
     * Mannequins have been updated to use all the new special paint types that are available.
     * Mannequins now support dye bottles.
+    * Mannequins now have a placement preview.
+    * Mannequins now have a giant version.
   * Added skin support for Haunted Astolfo Bean Plushie mod.
   * Added support for Real First Person 2 mod.
   * Added wand of style support for Overlord Skeleton Warrior & Converted Skeleton.
