@@ -21,6 +21,7 @@
   * Added new paint types misc 2, misc 3 and misc 4.
   * Added info screen to the global library.
   * Added new block model for the outfit maker. (Duvain_Feynorim)
+  * Added recipes for outfit maker, wand of style and skin slot unlock items.
 * Changed
   * Updated ko_KR.lang file. (M_H_Berre)
   * Slim weapons for slim arms! (will maybe change this back)
@@ -32,6 +33,9 @@
   * Reworked most of the global library layout to give the content more space.
   * Change a lot of the skin IO logic and added auto skin recovery when a skin fails to load.
   * Moved normal paint to the top of the colour mixer list.
+  * Added missing labels to the dye table and hologram projector GUIs.
+  * Added a scrollbar the colour mixer paint type dropdown.
+  * Changed Halloween gift.
 * Fixed
   * Mod compatibility add-ons always being loaded.
   * Fixed strange wardrobe layout if entity did not have outfit slots.
@@ -60,6 +64,8 @@
   * Fixed lighting issue in the global library.
   * Added missing particle textures from most blocks.
   * Fixed some block models trying to load invalid textures.
+  * Fixed bottom armourer grid not always rendering.
+  * Fixed tooltip going off screen in the armourer GUI.
 * Refactor
   * Switch most GUI to a new GUI backend system.
   * Reworked most of the global library IO into task classes.
