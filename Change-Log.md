@@ -1,6 +1,8 @@
 # Armourer's Workshop Change Log
 
 ## Development (coming in next build)
+
+## Build 1.12.2-0.50.0
 * Added
   * Mannequins 2.0 - *A full rewrite of mannequins from the ground up*
     * Mannequins are now entities and can be placed at any location not just the block grid.
