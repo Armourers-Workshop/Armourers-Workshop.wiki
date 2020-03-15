@@ -1,7 +1,27 @@
 # Armourer's Workshop Change Log
 
 ## Development (coming in next build)
-
+* Added
+  * Sneaking when placing mannequin will lock it to the block grid and old rotations.
+* Changed
+  * Added missing localization for the mannequin update button.
+  * Added missing localizations for the tooltip of the blending tool.
+  * Updated ko_KR lang file. (JasonJeong)
+  * Updated ru_RU lang file. (Companion Cube)
+  * Moved elements on the armourer GUI to better fit some languages.
+* Fixed
+  * Fixed client crash on servers cause by mannequin.
+  * Fixed colour mixer not dropping contents when broken.
+  * Fixed mannequins not dropping items when broken.
+  * Fixed depth not always being enabled when rendering skins as items.
+  * Fixed lighting issues when rendering skins as items.
+  * Fixed right clicking a skin replaces all old skins of that type.
+  * Soap will no longer delete mannequins.
+  * Fixed a lot of issues with mannequin rotation data.
+  * Fixed scale issue with items on child mannequins.
+  * Fixed scale issue with items on slim mannequins.
+  * Fixed bows on mannequins trying to follow both arms.
+  * Fixed mannequin hands not getting synced until the GUI was opened.
 ## Build 1.12.2-0.50.0
 * Added
   * Mannequins 2.0 - *A full rewrite of mannequins from the ground up*
