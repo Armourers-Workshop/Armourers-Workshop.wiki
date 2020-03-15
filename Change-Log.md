@@ -1,6 +1,8 @@
 # Armourer's Workshop Change Log
 
 ## Development (coming in next build)
+
+## Build 1.12.2-0.50.1
 * Added
   * Sneaking when placing mannequin will lock it to the block grid and old rotations.
 * Changed
