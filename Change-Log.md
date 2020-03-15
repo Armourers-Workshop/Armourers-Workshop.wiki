@@ -1,6 +1,7 @@
 # Armourer's Workshop Change Log
 
 ## Development (coming in next build)
+Nothing yet!
 
 ## Build 1.12.2-0.50.1
 * Added
