@@ -10,7 +10,7 @@
   * Updated ru_RU lang file. (Companion Cube)
   * Moved elements on the armourer GUI to better fit some languages.
 * Fixed
-  * Fixed client crash on servers cause by mannequin.
+  * Fixed client crash on servers cause by mannequins.
   * Fixed colour mixer not dropping contents when broken.
   * Fixed mannequins not dropping items when broken.
   * Fixed depth not always being enabled when rendering skins as items.
