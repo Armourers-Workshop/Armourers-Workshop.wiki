@@ -142,6 +142,7 @@ Stub<br/><br/>
 
 ## Hue Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/hue-tool.png"> The Hue tool has some very important options that make it functionally different than the paintbrush. To use the Hue tool first set its colour with the [Colour Mixer](Blocks#Colour-Mixer), after that it can be used on [Skin Cubes](Blocks#Skin-Cubes) to change their colour. Sneak right clicking the Hue tool in the air will open its settings.
+
 ***Settings***
 * *change hue - Whether the tool should affect what color the face is.*
 * *change saturation - Whether the tool should affect how colorful the face is.*
