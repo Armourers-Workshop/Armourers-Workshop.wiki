@@ -98,13 +98,13 @@ Stub<br/><br/>
 
 # Painting Tools
 ## Paintbrush
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/paintbrush.png"> The paintbrush is the most basic painting tool use to create skins. To use the paintbrush first set it's colour with the [Colour Mixed](Blocks#Colour-Mixer), after that it can be used on [Skin Cubes](Blocks#Skin-Cubes) to change their colour. Sneak right clicking the paintbrush in the air will open it's settings.
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/paintbrush.png"> The paintbrush is the most basic painting tool use to create skins. To use the paintbrush first set its colour with the [Colour Mixer](Blocks#Colour-Mixer), after that it can be used on [Skin Cubes](Blocks#Skin-Cubes) to change their colour. Sneak right clicking the paintbrush in the air will open its settings.
 
 ***Settings***
 * *full block mode - Set if a full block should be painted or only 1 face.*
 
 ***Tips***
-* *sneak right click on the [Colour Mixed](Blocks#Colour-Mixer) to quickly change the colour*<br/>
+* *sneak right click on the [Colour Mixer](Blocks#Colour-Mixer) to quickly change the colour*<br/>
 * *sneak right click on the [Armourer](Blocks#Armourer) to quickly paint all [Skin Cubes](Blocks#Skin-Cubes) in the building grid*
 
 ***Recipe***<br/>
@@ -141,9 +141,18 @@ Stub<br/><br/>
 Stub<br/><br/>
 
 ## Hue Tool
-<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/hue-tool.png">
+<img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/hue-tool.png"> The Hue tool has some very important options that make it functionally different than the paintbrush. To use the Hue tool first set its colour with the [Colour Mixer](Blocks#Colour-Mixer), after that it can be used on [Skin Cubes](Blocks#Skin-Cubes) to change their colour. Sneak right clicking the Hue tool in the air will open its settings.
+***Settings***
+* *change hue - Whether the tool should affect what color the face is.*
+* *change saturation - Whether the tool should affect how colorful the face is.*
+* *change brightness - Whether the tool should affect how bright the color on the face is.*
+* *change paint type - Whether the tool should affect the markers defining dyes, flicker, or skin type.*
+* *full block mode - Set if a full block should be painted or only 1 face.*
 
-The Hue tool has some very important options that make it functionally different than the paintbrush. Namely, it has the option to toggle whether the color that the Hue Tool was assigned to affect the overall color, overall hue, overall brightness, or paint type.  Each setting can be individually toggled.  One immediate use of the Hue Tool is to quickly mark sections of a skin as dyeable without affecting the paint color whatsoever by simply toggling off the first three options.  The marked sections will retain their shading and hue when dyed a different color.<br/><br/>
+***Tips***
+* *sneak right click on the [Armourer](Blocks#Armourer) to quickly affect all [Skin Cubes](Blocks#Skin-Cubes) in the building grid*
+* *turn off change paint type while leaving hue, saturation, and brightness on to quickly recolor dyed sections*
+* *turn on change paint type while leaving hue, saturation, and brightness off to quickly mark large colored sections as dyeable*
 
 ## Blending Tool
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/blend-tool.png">
