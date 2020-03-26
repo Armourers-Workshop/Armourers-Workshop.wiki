@@ -97,7 +97,7 @@ Stub<br/><br/>
 Stub<br/><br/>
 
 # Painting Tools
-## Paintbrush
+## [Paintbrush](Item-Paintbrush)
 <img align="left" src="http://plushie.moe/projects/armourers_workshop/wiki/items/x64/paintbrush.png"> The paintbrush is the most basic painting tool use to create skins. To use the paintbrush first set its colour with the [Colour Mixer](Blocks#Colour-Mixer), after that it can be used on [Skin Cubes](Blocks#Skin-Cubes) to change their colour. Sneak right clicking the paintbrush in the air will open its settings.
 
 ***Settings***
