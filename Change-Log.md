@@ -1,7 +1,19 @@
 # Armourer's Workshop Change Log
 
 ## Development (coming in next build)
-Nothing yet!
+* Added
+  * 
+* Changed
+  * Backend work for advanced skins.
+  * Updated zh_CN lang file. (SQwatermark)
+* Fixed
+  * Data copy issue in mannequin custom data serializes.
+  * Local skin not showing on mannequin and armourer when on a server.
+  * Rotation issues with arms and chest parts.
+  * Mannequins and armourers using the players painted texture sometimes.
+  * Crash when trying to bind painted texture before it is created.
+  * Join beta button being missing in the global library.
+  * Wardrobe starting slots config being limited to 8.
 
 ## Build 1.12.2-0.50.1
 * Added
@@ -25,6 +37,7 @@ Nothing yet!
   * Fixed scale issue with items on slim mannequins.
   * Fixed bows on mannequins trying to follow both arms.
   * Fixed mannequin hands not getting synced until the GUI was opened.
+
 ## Build 1.12.2-0.50.0
 * Added
   * Mannequins 2.0 - *A full rewrite of mannequins from the ground up*
