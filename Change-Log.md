@@ -1,8 +1,6 @@
 # Armourer's Workshop Change Log
 
 ## Development (coming in next build)
-* Added
-  * 
 * Changed
   * Backend work for advanced skins.
   * Updated zh_CN lang file. (SQwatermark)
