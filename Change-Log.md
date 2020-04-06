@@ -12,6 +12,8 @@
   * Crash when trying to bind painted texture before it is created.
   * Join beta button being missing in the global library.
   * Wardrobe starting slots config being limited to 8.
+  * Fixed flipped faces in OBJ exporter and create MTL file.
+  * Fixed full skin average dye data being set on each part.
 
 ## Build 1.12.2-0.50.1
 * Added
