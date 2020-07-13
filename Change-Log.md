@@ -213,21 +213,14 @@
   * Fixed skin serializer trying to parse the skin before it was fully downloaded.
   * Fixed parsing error in the set skin command.
 
-
-## Build 1.7.10-0.48.1
-* Changed
+## Build 1.7.10-0.48.2 - (2018-04-2)
+* Changed:
+  * Change colourable TESR render distance.
+  * Stopped the player preview clipping out of the wardrobe preview box.
   * Updated pt_BR lang file. (BreadFace)
   * Updated zh_CN lang file. (Ethan)
   * Updated ru_RU lang file. ([\\//972])
-
-
-## Build 1.7.10-0.48.0
-* Added
-  * Added code to check for a rehosted jar.
-* Changed
-  * Change colourable TESR render distance.
-  * Stopped the player preview clipping out of the wardrobe preview box.
-* Fixed
+* Fixed:
   * Fixed global library render bounding box.
   * Fixed armourer version text location being offset.
   * Fixed equipment cubes sort order in the creative tab.
@@ -235,15 +228,100 @@
   * Fixed wings sometimes not using the marker axes in linear mode.
   * Fixed potential NPE crash when rendering a skin preview.
 
+## Build 1.7.10-0.48.1 - (2018-03-26)
+* Added:
+  * Added new wardrobe tab images. (Ethan)
+  * Added new wardrobe tab tooltips.
+  * Added clear markers option to the armourer.
+  * Added skin preview system.
+  * Added setWardrobeOption command.
+  * Added hide overlay head skin option.
+* Changed:
+  * Updated wardrobe to use the GuiTabbed class.
+  * Renamed equipment wardrobe to wardrobe.
+  * Updated ru_RU lang file. ([\\//972])
+  * Updated pt_BR lang file. (BreadFace)
+  * Updated zh_CN lang file. (Ethan)
+* Fixed:
+  * Fixed player textures not loading.
+  * Lowered rubber banding effect in armourer item name textbox.
+  * Fixed tab tooltips sometimes rending in strange locations.
+  * Fixed tab tooltips sometimes rending under other GUI elements.
 
-## Build 1.7.10-0.47.1
+## Build 1.7.10-0.48.0 - (2018-02-28)
+* Added:
+  * Added texture for wing slot unlock item.
+  * Added fine tune buttons to the hologram projector and armourer GUI sliders.
+  * Added ender inventory option to block skins.
+  * Added movement types to wing skins.
+  * Added new skin ID system.
+  * Added code for adding skins to NPC's on spawn. (enable in the config)
+  * Added new skin cache system.
+  * Allowed all tools to be skinned.
+  * Added linking tool. art (LordPhrozen)
+  * Added contributors system.
+  * Added glowing option to the hologram projector.
+  * Added slimes as a skinnable entity.
+  * Added more slots to the mannequin.
+  * New skin item renderer. (skin no longer clip outside of slot bounds)
+  * Added code to check for a rehosted jar.
+* Changed:
+  * Added recipe for the hologram projector.
+  * Added recipe for the blending tool.
+  * Moved arrow skins into the bow skin.
+  * Allowed more than one wing skin to be equipped.
+  * Removed the global skin librarys WIP text and added a recipe.
+  * Changed the hologram projector recipe to use light blue glass.
+  * Added recipe for the wing slot unlock item.
+  * Increased the size of the wing building bounds.
+  * Allowed give set skin commands to add dyes.
+  * Sorted items in the creative tab.
+  * Debug tooltip cleanup.
+  * Loading skin rollover text cleanup.
+  * Removed console spam when player connects to a server.
+  * Added BredFace to the contributors.
+  * Added slot index to the setSkin command.
+  * Moved wing skin chest box to line up with the chest skin.
+  * Added loading animation to the global library.
+  * Changed download URL for player textures.
+  * Improved item render override logic.
+  * Moved item overrides into their own config file.
+  * Updated Minecraft add-on for all normal tools.
+  * Updated Botania add-on for new tools.
+  * Changed the dye table layout.
+* Fixed:
+  * Fixed the skin settings tab in the armourer sometimes showing when it should not.
+  * Fix wing skins rotating wrong on some axis.
+  * Fixed skin dyes not working on chickens, creepers and ghasts.
+  * Fixed skin render offset on zombies.
+  * Skin limit limb movement only working for skin in the first slot.
+  * Fixed edit skin button being visible when the player is not part of the beta.
+  * Fixed library files not loading if the path had the file name in it.
+  * Fixed clients sometimes spam requesting the same skins.
+  * Fixed not being able to download skins with a colon symbol in the name.
+  * Hopefully fixed item dupe bug with mannequins.
+  * Fixed skins on entities not rotating when the entity is killed.
+  * Fixed hologram projector not rendering skins with a helper.
+* Art:
+  * Wing slot unlock item texture by LordPhrozen.
+  * Linking tool art by LordPhrozen.
+  * Global library loading animation by LordPhrozen.
+* Localisations:
+  * Updated ru_RU lang file. ([\\//972])
+  * Updated zh_CN lang file. (Ethan)
+  * Updated en-US and pt_BR lang files. (BredFace)
+* Code/Retractor:
+  * Updated armourer tile entity to use the mod tile entity.
+  * Added some API documentation.
+
+## Build 1.7.10-0.47.1 - (2017-09-14)
 * Fixed
   * Fixed the invalid Java version error not showing if an older version of java 8 is installed.
 * Changed
   * Update zh_CN lang file. (Ethan)
 
 
-## Build 1.7.10-0.47.0
+## Build 1.7.10-0.47.0 - (2017-09-13)
 * Added
   * Added beta access for global library skin uploading.
     * Likes system.
