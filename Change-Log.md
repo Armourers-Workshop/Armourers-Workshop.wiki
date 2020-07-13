@@ -12,6 +12,7 @@
   * Switched release type to beta.
   * Colour mixer can now preview; rainbow, flicker and pulse paints.
   * Rewrite and update pt langs. ([EzerArch](https://github.com/EzerArch))
+  * Disabled access to the advanced skins.
   * Changed lang files to lower case.
 * Fixed
   * Data copy issue in mannequin custom data serializes.
