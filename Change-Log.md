@@ -2,7 +2,7 @@
 
 ## Development (coming in next build)
 * Added
-  * Added SQwatermark as a contributor.
+  * Added [SQwatermark](https://github.com/SQwatermark) as a contributor.
   * Fast cache system.
   * Added new paint types flash 1 & 2.
 * Changed
