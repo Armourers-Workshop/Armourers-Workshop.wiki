@@ -1,6 +1,8 @@
 # Armourer's Workshop Change Log
 
 ## Development - (coming in next build)
+
+## Build 1.12.2-0.50.1 - (2020-07-13)
 * Added
   * Added [SQwatermark](https://github.com/SQwatermark) as a contributor.
   * Fast cache system.
