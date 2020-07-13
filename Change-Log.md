@@ -1,9 +1,17 @@
 # Armourer's Workshop Change Log
 
 ## Development (coming in next build)
+* Added
+  * Added SQwatermark as a contributor.
+  * Fast cache system.
+  * Added new paint types flash 1 & 2.
 * Changed
   * Backend work for advanced skins.
   * Updated zh_CN lang file. (SQwatermark)
+  * Added another verson of realrender to the support list.
+  * Switched release type to beta.
+  * Colour mixer can now preview; rainbow, flicker and pulse paints.
+  * Rewrite and update pt langs. (@EzerArch)
 * Fixed
   * Data copy issue in mannequin custom data serializes.
   * Local skin not showing on mannequin and armourer when on a server.
@@ -14,6 +22,16 @@
   * Wardrobe starting slots config being limited to 8.
   * Fixed flipped faces in OBJ exporter and create MTL file.
   * Fixed full skin average dye data being set on each part.
+  * Fixed global library crash when failed remote user check set a null user.
+  * Fixed server crash if an entity seats rotation becomes invalid.
+  * Fixed dye table bottles not working on players or mannequins.
+  * Fixed server skin thread sometimes getting locked up.
+  * Fixed hologram projectors rotation offset not getting updated.
+  * Fixed user info lookup sometimes returning a null plushie user.
+* Refactor
+  * Moved old file name tag into the skin IO class.
+  * Cleaned up v14 skin serializer code.
+  * Small advanced skin code cleanup.
 
 ## Build 1.12.2-0.50.1
 * Added
