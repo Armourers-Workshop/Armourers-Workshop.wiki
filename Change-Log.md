@@ -7,11 +7,12 @@
   * Added new paint types flash 1 & 2.
 * Changed
   * Backend work for advanced skins.
-  * Updated zh_CN lang file. (SQwatermark)
+  * Updated zh_CN lang file. ([SQwatermark](https://github.com/SQwatermark))
   * Added another verson of realrender to the support list.
   * Switched release type to beta.
   * Colour mixer can now preview; rainbow, flicker and pulse paints.
-  * Rewrite and update pt langs. (@EzerArch)
+  * Rewrite and update pt langs. ([EzerArch](https://github.com/EzerArch))
+  * Changed lang files to lower case.
 * Fixed
   * Data copy issue in mannequin custom data serializes.
   * Local skin not showing on mannequin and armourer when on a server.
