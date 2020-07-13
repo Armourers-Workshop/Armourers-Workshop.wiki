@@ -1,7 +1,8 @@
 # Armourer's Workshop Change Log
 
 ## Development - (coming in next build)
-Nothing yet!
+* Changed
+  * Reworked the command system.
 
 ## Build 1.12.2-0.50.3 - (2020-07-13)
 * Fixed
