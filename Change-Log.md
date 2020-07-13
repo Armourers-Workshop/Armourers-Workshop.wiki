@@ -3,7 +3,11 @@
 ## Development - (coming in next build)
 Nothing yet!
 
-## Build 1.12.2-0.50.1 - (2020-07-13)
+## Build 1.12.2-0.50.3 - (2020-07-13)
+* Fixed
+   * Fixed error with lang filenames.
+
+## Build 1.12.2-0.50.2 - (2020-07-13)
 * Added
   * Added [SQwatermark](https://github.com/SQwatermark) as a contributor.
   * Fast cache system.
