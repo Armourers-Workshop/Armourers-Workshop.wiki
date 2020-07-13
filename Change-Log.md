@@ -1,6 +1,6 @@
 # Armourer's Workshop Change Log
 
-## Development (coming in next build)
+## Development - (coming in next build)
 * Added
   * Added [SQwatermark](https://github.com/SQwatermark) as a contributor.
   * Fast cache system.
@@ -35,7 +35,7 @@
   * Cleaned up v14 skin serializer code.
   * Small advanced skin code cleanup.
 
-## Build 1.12.2-0.50.1
+## Build 1.12.2-0.50.1 - (2020-03-15)
 * Added
   * Sneaking when placing mannequin will lock it to the block grid and old rotations.
 * Changed
@@ -58,7 +58,7 @@
   * Fixed bows on mannequins trying to follow both arms.
   * Fixed mannequin hands not getting synced until the GUI was opened.
 
-## Build 1.12.2-0.50.0
+## Build 1.12.2-0.50.0 - (2020-03-14)
 * Added
   * Mannequins 2.0 - *A full rewrite of mannequins from the ground up*
     * Mannequins are now entities and can be placed at any location not just the block grid.
@@ -136,7 +136,7 @@
       * `IWardrobeCap` - Used to access extra wardrobe data that is not skin stacks.
       * `IPlayerWardrobeCap` - Extents `IWardrobeCap` holds extra wardrobe data that is only for players.
 
-## Build 1.12.2-0.49.1
+## Build 1.12.2-0.49.1 - (2019-07-15)
 * Added
   * Added armourers clearSkin command. (usage `/armourers clearSkin <player> <skintype> <slot id>`)
   * Added warning message if Mo' bends is intalled.
@@ -164,7 +164,7 @@
   * Move block skin placement code into a helper class.
 
 
-## Build 1.12.2-0.49.0
+## Build 1.12.2-0.49.0 - (2019-04-11)
 
 #### Big rewrite to most of the mod, too much to list!
 
@@ -188,7 +188,7 @@
   * Added template icons for axe, hoe, pickaxe, shield and shovel. (skylandersking)
 
 
-## Build 1.7.10-0.48.3
+## Build 1.7.10-0.48.3 - (2018-08-28)
 * Added
   * Added config option to recover skins from items in the skinning table.
   * Added recipe for linking tool.
