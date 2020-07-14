@@ -1,6 +1,6 @@
 # Armourer's Workshop Change Log - 1.7.10
 
-## Build 1.7.10-0.48.3 - (2020-07-14)
+## Build 1.7.10-0.48.5 - (2020-07-14)
 Most of this is backported from the 1.12.2 version.
 
 * Major Features 
