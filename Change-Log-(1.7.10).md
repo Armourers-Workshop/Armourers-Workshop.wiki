@@ -1,5 +1,49 @@
 # Armourer's Workshop Change Log - 1.7.10
 
+## Build 1.7.10-0.48.3 - (2020-07-14)
+Most of this is backported from the 1.12.2 version.
+
+* Major Features 
+  * Outfit System
+  * Added new skin types.
+    * Pickaxe
+    * Axe
+    * Shovel
+    * Hoe
+  * Fast cache system.
+* Minor Features
+  * Added skin select option to the global library.
+  * Skin type icons in global library preview panels.
+  * Threaded skin downloading.
+* Changed
+  * Added _Hoppang_ to the credits.
+  * Added contributor ring for IS_Jump.
+  * Updated Thundercat's contributor roles.
+  * Added BlackGear27 as a contributor.
+  * Removed slow model bake option.
+  * Backported contributor rings.
+  * Change shield skin to show it only works in 1.12.
+  * Backported the new wardrobe layout.
+  * Updated global library permission system to match with 1.12.2.
+  * Updated to use new override skin properties for each part.
+* Fixed
+  * Fixed server lag in isRenderItem (LemADEC)
+  * Fixed some render offset issues with legs and feet.
+  * Fixed limit limbs option not working with skirts.
+  * Fixed dropdown menus not working in some GUIs.
+  * Fixed server skin thread sometimes getting locked up.
+  * Fixed setItemAsSkinnable command using the wrong config file.
+  * Fixed block skins not having an icon set.
+  * Fix sources jar including compiled classes.
+* Art
+  * Backported 1.12.2 item textures.
+* Localisations
+  * Added es_ES lang file. (BlackGear27)
+  * Updated zh_CN lang file. (Ethan)
+  * Updated ko_KR lang file, (_Hoppang_)
+* Code/Retractor
+  * Backported SkinRenderData class from 1.12.2.
+
 ## Build 1.7.10-0.48.3 - (2018-08-28)
 * Added
   * Added config option to recover skins from items in the skinning table.
