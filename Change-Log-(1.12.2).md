@@ -1,8 +1,13 @@
 # Armourer's Workshop Change Log - 1.12.2
 
 ## Development - (coming in next build)
+* Added
+  * Added scrolling to the global library home screen.
 * Changed
   * Reworked the command system.
+  * Removed slow model baking option.
+* Fixed
+  * Fixed not being able to download skins with certain characters in their names.
 
 ## Build 1.12.2-0.50.3 - (2020-07-13)
 * Fixed
