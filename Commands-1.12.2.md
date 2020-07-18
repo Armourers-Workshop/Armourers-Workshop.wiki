@@ -10,6 +10,7 @@ Commands parameters with square brackets **[]** are optional.<br/>
 Commands parameters with vertical bars **|** show command options.
 
 # Overview
+### Public Build
 * `armourers`
   * `adminPanel`
   * `clearModelCache <player>`
@@ -24,6 +25,22 @@ Commands parameters with vertical bars **|** show command options.
   * `setWardrobeOption setWardrobeOption <player> <option> <value>`
   * `wardrobe`
     * `setColour <player> <colour type> <colour>`
+
+### Dev Build
+* `armourers`
+  * `admin_panel`
+  * `export_skin <format> "<file name>" [scale]`
+  * `give_skin "<skin name>" [dye]`
+  * `set_item_skinnable <skintype> <add|remove>`
+  * `clear_cache <client | server> [player]`
+  * `wardrobe`
+    * `clear_skin <player> <skin type> <slot id>`
+    * `clear_skins <player>`
+    * `set_colour <player> <colour type> <colour>`
+    * `set_skin <player> <slot id> "<skin name>" [dye]`
+    * `set_unlocked_slots <player> <skin type> <amount 1-8>`
+    * `set_option <player> <option> <value>`
+    * `resync <player>`
 
 # Commands
 #### Admin Panel  
