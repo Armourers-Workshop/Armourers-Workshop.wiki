@@ -9,7 +9,7 @@
 # Welcome
 Welcome to the Armourers Workshop Wiki!
 
-This wiki is still being worked on, please check back later.
+This wiki is still being worked on, so some pages are not fill out yet. If you are questions that are not on the wiki please drop by the [Discord Server](https://discord.gg/5Z3KKvU).
 
 # Terminology
 * Skin - A 3D voxel model that can be created in Armourers Workshop.
