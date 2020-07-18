@@ -1,11 +1,18 @@
-Welcome to the Armourers-Workshop wiki!
 
-This wiki is still being worked on, please check back later.
 
 ![](https://raw.githubusercontent.com/RiskyKen/Armourers-Workshop/master/web/aw-forum/banner-edit.png)
 
-![](http://plushie.moe/projects/armourers_workshop/wiki/viking_helmet.png)
+# Contents
+* [Welcome](Home#Welcome)
+* [Terminology](Home#Terminology)
 
-![](http://plushie.moe/projects/armourers_workshop/wiki/skinnable_3.png)
+# Welcome
+Welcome to the Armourers Workshop Wiki!
 
-![](http://plushie.moe/projects/armourers_workshop/wiki/skinnable_2.png)
+This wiki is still being worked on, please check back later.
+
+# Terminology
+* Skin - A 3D voxel model that can be created in Armourers Workshop.
+* Texture - A 2D texture that is used on the player as part of vanilla Minecraft. (normally 64x32 or 64x64 in size)
+
+![](http://plushie.moe/projects/armourers_workshop/wiki/viking_helmet.png)![](http://plushie.moe/projects/armourers_workshop/wiki/skinnable_3.png)
