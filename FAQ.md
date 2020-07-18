@@ -55,3 +55,9 @@
 
 **Q:** Why do my items render in 1st person but not 3rd person or for other people<br/>
 **A:** Do you have the "Obfuscate" mod installed? If so this is the cause. They are incompatible.
+
+
+# Known Incompatibilities
+
+ * Obfuscate
+ * TLauncher ( the 3rd party version)
