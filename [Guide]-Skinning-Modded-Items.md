@@ -15,17 +15,17 @@ Type `/armourers setItemSkinnable <skintype> remove` while holding the item to b
 # 1.7.10
 **Before trying to skin items in 1.7.10 make sure you have updated to build 1.7.10-0.48.5 or newer.**
 
-## Single Player
+### Single Player
 
 Type `/armourers setItemAsSkinnable` while holding the item to be marked as skinnable, then restart the game.
 
-## Multi-Player
+### Multi-Player
 
 Go into a single player world and type `/armourers setItemAsSkinnable` while holding the item to be marked as skinnable, then exit the game.
 
 After this copy the file `<mc instance>/config/armourersWorkshop/overrides.cfg` to the server and any clients that will be connecting.
 
-## Manual File Editing
+### Manual File Editing
 If you like you can manually edit the `<mc instance>/config/armourersWorkshop/overrides.cfg` file.
 
 File format is as follows.
