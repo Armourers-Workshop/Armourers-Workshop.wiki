@@ -8,6 +8,9 @@
   * Removed slow model baking option.
 * Fixed
   * Fixed not being able to download skins with certain characters in their names.
+  * Fixed skin library commands being run on the wrong thread.
+  * Fixed deadlock when trying to save file and syncing the library at the same time.
+  * Fixed not being able to join the global library beta.
 
 ## Build 1.12.2-0.50.3 - (2020-07-13)
 * Fixed
