@@ -3,6 +3,7 @@
 ## Development - (coming in next build)
 * Added
   * Added scrolling to the global library home screen.
+  * Added custom palette system to the colour mixer.
 * Changed
   * Reworked the command system.
   * Removed slow model baking option.
@@ -12,6 +13,8 @@
   * Fixed deadlock when trying to save file and syncing the library at the same time.
   * Fixed not being able to join the global library beta.
   * Fixed skin list not being refreshed after deleting a skin from the global library.
+  * Try to stop the debug text from sometimes showing with other mod text.
+  * Stop GUI help tips from playing pressed sounds. 
 
 ## Build 1.12.2-0.50.3 - (2020-07-13)
 * Fixed
