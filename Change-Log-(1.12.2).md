@@ -11,6 +11,7 @@
   * Fixed skin library commands being run on the wrong thread.
   * Fixed deadlock when trying to save file and syncing the library at the same time.
   * Fixed not being able to join the global library beta.
+  * Fixed skin list not being refreshed after deleting a skin from the global library.
 
 ## Build 1.12.2-0.50.3 - (2020-07-13)
 * Fixed
