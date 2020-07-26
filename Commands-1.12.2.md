@@ -10,23 +10,6 @@ Commands parameters with square brackets **[]** are optional.<br/>
 Commands parameters with vertical bars **|** show command options.
 
 # Overview
-### Public Build
-* `armourers`
-  * `adminPanel`
-  * `clearModelCache <player>`
-  * `clearSkin <player>`
-  * `clearSkins <player> <skin type> <slot id>`
-  * `exportSkin <format> "<file name>" [scale]`
-  * `giveSkin "<skin name>" [dye]`
-  * `resyncWardrobe <player>`
-  * `setItemSkinnable <skintype> <add|remove>`
-  * `setSkin <player> <slot id> "<skin name>" [dye]`
-  * `setUnlockedWardrobeSlots <player> <skin type> <amount 1-8>`
-  * `setWardrobeOption setWardrobeOption <player> <option> <value>`
-  * `wardrobe`
-    * `setColour <player> <colour type> <colour>`
-
-### Dev Build
 * `armourers`
   * `admin_panel`
   * `export_skin <format> "<file name>" [scale]`
@@ -41,6 +24,22 @@ Commands parameters with vertical bars **|** show command options.
     * `set_unlocked_slots <player> <skin type> <amount 1-8>`
     * `set_option <player> <option> <value>`
     * `resync <player>`
+
+### Pre 1.12.2-0.50.4
+* `armourers`
+  * `adminPanel`
+  * `clearModelCache <player>`
+  * `clearSkin <player>`
+  * `clearSkins <player> <skin type> <slot id>`
+  * `exportSkin <format> "<file name>" [scale]`
+  * `giveSkin "<skin name>" [dye]`
+  * `resyncWardrobe <player>`
+  * `setItemSkinnable <skintype> <add|remove>`
+  * `setSkin <player> <slot id> "<skin name>" [dye]`
+  * `setUnlockedWardrobeSlots <player> <skin type> <amount 1-8>`
+  * `setWardrobeOption setWardrobeOption <player> <option> <value>`
+  * `wardrobe`
+    * `setColour <player> <colour type> <colour>`
 
 # Commands
 #### Admin Panel  
