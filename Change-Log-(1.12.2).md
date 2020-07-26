@@ -7,6 +7,8 @@
 * Changed
   * Reworked the command system.
   * Removed slow model baking option.
+  * Update zh_CN lang file. ([SQwatermark](https://github.com/SQwatermark))
+  * Updated ko_KR lang file. (JasonJeong)
 * Fixed
   * Fixed not being able to download skins with certain characters in their names.
   * Fixed skin library commands being run on the wrong thread.
@@ -14,7 +16,9 @@
   * Fixed not being able to join the global library beta.
   * Fixed skin list not being refreshed after deleting a skin from the global library.
   * Try to stop the debug text from sometimes showing with other mod text.
-  * Stop GUI help tips from playing pressed sounds. 
+  * Stop GUI help tips from playing pressed sounds.
+  * Fixed skinned arrow entities not rendering as skinned.
+  * Fixed armourer texture type always being stuck in user mode.
 
 ## Build 1.12.2-0.50.3 - (2020-07-13)
 * Fixed
