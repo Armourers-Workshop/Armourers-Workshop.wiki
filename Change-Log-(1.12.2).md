@@ -9,6 +9,7 @@
   * Removed slow model baking option.
   * Update zh_CN lang file. ([SQwatermark](https://github.com/SQwatermark))
   * Updated ko_KR lang file. (JasonJeong)
+  * Updated ru_RU lang file. (Companion Cube)
 * Fixed
   * Fixed not being able to download skins with certain characters in their names.
   * Fixed skin library commands being run on the wrong thread.
