@@ -1,6 +1,9 @@
 # Armourer's Workshop Change Log - 1.12.2
 
 ## Development - (coming in next build)
+Nothing yet!
+
+## Build 1.12.2-0.50.4 - (2020-07-26)
 * Added
   * Added scrolling to the global library home screen.
   * Added custom palette system to the colour mixer.
