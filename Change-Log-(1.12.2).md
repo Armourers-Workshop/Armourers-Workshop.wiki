@@ -3,6 +3,10 @@
 ## Development - (coming in next build)
 Nothing yet!
 
+## Build 1.12.2-0.50.5 - (2020-07-27)
+* Fixed
+  * Fixed client crash if arrow has no shooting entity set. 
+
 ## Build 1.12.2-0.50.4 - (2020-07-26)
 * Added
   * Added scrolling to the global library home screen.
