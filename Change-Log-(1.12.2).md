@@ -1,7 +1,13 @@
 # Armourer's Workshop Change Log - 1.12.2
 
 ## Development - (coming in next build)
-Nothing yet!
+* Changed
+  * Switch to model replace mode if `tlauncher_custom_cape_skin` is installed.
+* Fixed
+  * Fixed LODs not working on mannequins.
+  * Fixed a lot of missing LOD renders.
+  * Fixed some object spammy loops in the SkinnableEntityRegisty class.
+  * Fixed set skin command not working.
 
 ## Build 1.12.2-0.50.5 - (2020-07-27)
 * Fixed
