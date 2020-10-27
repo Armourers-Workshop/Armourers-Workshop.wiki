@@ -9,3 +9,11 @@ The global library has a 3 strike rule, if you get 3 strikes your account will b
 5. Do not upload illegal content.
 
 ## Derivative Works
+
+Derivative works are allowed on the global library. Please make sure any skins you upload from others are heavily edited and credited.
+
+Basic edits like recolours or settings changes are not allowed.
+
+## Account Requirements
+
+Please note that you must have a legitimate Minecraft account to join. This is to help with moderation and prevent spammers.
