@@ -2,6 +2,12 @@
 
 ## Development - (coming in next build)
 * Added
+  * Global Library Update
+    * Everyone is now able to join. (no more beta codes)
+    * Added new join screen and rules.
+    * Added option to report skins.
+    * Added new star rating system.
+    * Added new search sorting options.
   * Added config options for each skin tooltip.
 * Changed
   * Switch to model replace mode if `tlauncher_custom_cape_skin` is installed.
@@ -12,6 +18,8 @@
   * Fixed some object spammy loops in the SkinnableEntityRegisty class.
   * Fixed set skin command not working.
   * Fixed console spam when skin library is open.
+  * Fixed crash from scala import.
+  * Fixed frame drops when uploading skins.
 
 ## Build 1.12.2-0.50.5 - (2020-07-27)
 * Fixed
