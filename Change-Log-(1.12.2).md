@@ -4,7 +4,7 @@
 * Added
   * Global Library Update
     * Everyone is now able to join. (no more beta codes)
-    * Added new join screen and rules.
+    * Added new join screen and [rules](https://github.com/RiskyKen/Armourers-Workshop/wiki/Global-Library-Rules).
     * Added option to report skins.
     * Added new star rating system.
     * Added new search sorting options.
