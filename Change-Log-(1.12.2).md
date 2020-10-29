@@ -9,9 +9,11 @@
     * Added new star rating system.
     * Added new search sorting options.
   * Added config options for each skin tooltip.
+  * Added `/armourers open_folder` command.
 * Changed
   * Switch to model replace mode if `tlauncher_custom_cape_skin` is installed.
   * OBJ exporter now shows layer names.
+  * Paint markers now show when holding soap.
 * Fixed
   * Fixed LODs not working on mannequins.
   * Fixed a lot of missing LOD renders.
