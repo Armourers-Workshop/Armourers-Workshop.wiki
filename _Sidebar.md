@@ -48,6 +48,7 @@
   * [![](http://plushie.moe/projects/armourers_workshop/wiki/items/hue-tool.png) Hue Tool](Items#hue-tool)
   * [![](http://plushie.moe/projects/armourers_workshop/wiki/items/blend-tool.png) Blending Tool](Items#blending-tool)
 ## Miscellaneous
+* [Global Library Rules](Global-Library-Rules)
 * Configuration File
 * Mod Compatibility
 * [Data Types](Data-Types)
