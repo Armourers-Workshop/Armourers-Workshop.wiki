@@ -14,6 +14,8 @@
   * Switch to model replace mode if `tlauncher_custom_cape_skin` is installed.
   * OBJ exporter now shows layer names.
   * Paint markers now show when holding soap.
+  * Changed outfit maker slots to accept any skin.
+  * Disabled texture paint. (broken just now)
 * Fixed
   * Fixed LODs not working on mannequins.
   * Fixed a lot of missing LOD renders.
@@ -22,6 +24,7 @@
   * Fixed console spam when skin library is open.
   * Fixed crash from scala import.
   * Fixed frame drops when uploading skins.
+  * Fixed skins with texture paint rendering offset on some entities.
 
 ## Build 1.12.2-0.50.5 - (2020-07-27)
 * Fixed
