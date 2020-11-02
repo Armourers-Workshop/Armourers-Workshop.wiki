@@ -25,6 +25,9 @@
   * Fixed crash from scala import.
   * Fixed frame drops when uploading skins.
   * Fixed skins with texture paint rendering offset on some entities.
+  * Fixed mannequins being editable in protected zones.
+  * Fixed dye tables GUI size being set wrong.
+  * Fixed JEI overlay issues with library and global library.
 
 ## Build 1.12.2-0.50.5 - (2020-07-27)
 * Fixed
