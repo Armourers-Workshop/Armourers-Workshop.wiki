@@ -16,6 +16,7 @@
   * Paint markers now show when holding soap.
   * Changed outfit maker slots to accept any skin.
   * Disabled texture paint. (broken just now)
+  * Added small offset to skin arms render preview.
 * Fixed
   * Fixed LODs not working on mannequins.
   * Fixed a lot of missing LOD renders.
@@ -28,6 +29,8 @@
   * Fixed mannequins being editable in protected zones.
   * Fixed dye tables GUI size being set wrong.
   * Fixed JEI overlay issues with library and global library.
+  * Fixed wardrobe tabs sometimes going outside of the visible index.
+  * Fixed mannequin 2nd layer textures not rendering.
 
 ## Build 1.12.2-0.50.5 - (2020-07-27)
 * Fixed
