@@ -9,7 +9,7 @@
 Type `/armourers set_item_skinnable <skintype> add` while holding the item to be marked as skinnable.
 
 
-Type `/armourers setItemSkinnable <skintype> remove` while holding the item to be unmarked as skinnable.
+Type `/armourers set_item_skinnable <skintype> remove` while holding the item to be unmarked as skinnable.
 
 `<skintype>` See [Data Types > Skin Types](Data-Types#skin-types) for valid values.
 # 1.7.10
