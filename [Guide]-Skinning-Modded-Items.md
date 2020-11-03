@@ -6,7 +6,7 @@
 # Intro
 
 # 1.12.2
-Type `/armourers setItemSkinnable <skintype> add` while holding the item to be marked as skinnable.
+Type `/armourers set_item_skinnable <skintype> add` while holding the item to be marked as skinnable.
 
 
 Type `/armourers setItemSkinnable <skintype> remove` while holding the item to be unmarked as skinnable.
