@@ -17,6 +17,8 @@
   * Changed outfit maker slots to accept any skin.
   * Disabled texture paint. (broken just now)
   * Added small offset to skin arms render preview.
+  * Replaced global library previous/next buttons with icon versions.
+  * Added better error checking for invalid local profiles.
 * Fixed
   * Fixed LODs not working on mannequins.
   * Fixed a lot of missing LOD renders.
@@ -31,6 +33,7 @@
   * Fixed JEI overlay issues with library and global library.
   * Fixed wardrobe tabs sometimes going outside of the visible index.
   * Fixed mannequin 2nd layer textures not rendering.
+  * Fixed GSL stats panel rendering bright when JEI is intalled.
 
 ## Build 1.12.2-0.50.5 - (2020-07-27)
 * Fixed
