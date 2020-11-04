@@ -1,6 +1,8 @@
 # Armourer's Workshop Change Log - 1.12.2
 
 ## Development - (coming in next build)
+
+## Build 1.12.2-0.51.0 - (2020-11-04)
 * Added
   * Global Library Update
     * Everyone is now able to join. (no more beta codes)
