@@ -1,4 +1,4 @@
-# Common Questions
+# Common Questions ❔
 
 **Q:** Can Slabs/Stairs be added?<br/>
 **A:** No, it requires a lot of rendering power and is hard to implement.
@@ -33,7 +33,7 @@
 **Q:** What are the commands for this mod?<br/>
 **A:** Check here - https://github.com/RiskyKen/Armourers-Workshop/wiki/Commands
 
-# Troubleshooting
+# Troubleshooting 🔧
 
 **Q:** Skins don't show on a weapon when I hold them and I can't apply skin to them in the Skinning Table!<br/>
 **A:** You need to add this item to AW item list. On 1.7.10 hold item in your hand and type a command `/armourers seItemAsSkinnable`<br /> On 1.12.2+ hold item in your hand and type a command `/armourers setItemSkinnable <add|remove>`
