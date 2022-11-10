@@ -1,7 +1,7 @@
 **The current permission system only valid on 1.16/1.18 forge**
 
 
-| Permission Name | Description |
+| Node Name | Description |
 |-----------------|-------------|
 | armourers_workshop:skin-cube.undo |  |
 | armourers_workshop:skin-cube.redo |  |
