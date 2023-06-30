@@ -15,7 +15,7 @@ if (wardrobe.isValid()) {
 
 ### Skin
 
-For get a skin object.
+Get a skin object.
 ```js
 skin = wardrobe.loadSkin("ks:13776");
 skin = wardrobe.loadSkinFromDB("ks:13776");
@@ -23,65 +23,65 @@ skin = wardrobe.loadSkinFromDB("ks:13776");
 
 That `wardrobe.loadSkinFromDB` will save the skin to the skin database, and the returns a skin object pointing to db. so you need to call once at the right time, and then reuse the skin object.
 ```js
-if (g_skin === null) {
-    g_skin = wardrobe.loadSkinFromDB("ks:13776");
+if (gobal_skin === null) {
+    gobal_skin = wardrobe.loadSkinFromDB("ks:13776");
 }
 skin = g_skin;
 ```
 
-For get a skin object from item stack.
+Get a skin object from item stack.
 ```js
 skin = wardrobe.loadSkinByItem(itemStack);
 ```
 
-For get a skin object to item stack.
+Get a skin object to item stack.
 ```js
 itemStack = skin.asItemStack();
 ```
 
-For get a skin object type.
+Get a skin object type.
 ```js
 skin_type = skin.type;
 ```
 
-For get a skin object identifier.
+Get a skin object identifier.
 ```js
 skin_identifier = skin.identifier;
 ```
 
-For add a skin object into item stack.
+Add a skin object into item stack.
 ```js
 skin.addTo(itemStack);
 ```
 
-For clear a skin object from item stack.
+Clear a skin object from item stack.
 ```js
 skin.removeFrom(itemStack);
 ```
 
 ### Control
 
-For get a equipped skin item stack from entity.
+Get a equipped skin item stack from entity.
 ```js
 itemStack = wardrobe.getItem("outfit", 0);
 ```
 
-For equip a skin item stack into entity.
+Equip a skin item stack into entity.
 ```js
 wardrobe.setItem(skin.type, 0, skin.asItemStack());
 ```
 
-For unequip a skin item stack from entity, you need equip a air item stack.
+Unequip a skin item stack from entity, you need equip a air item stack.
 ```js
 wardrobe.setItem("outfit", 0, AIR_ITEM_STACK);
 ```
 
-For unequip all skin item stack from entity.
+Unequip all skin item stack from entity.
 ```js
 wardrobe.clear();
 ```
 
-For change the render optins.
+Change the render optins.
 ```js
 wardrobe.enable("render.head");
 wardrobe.enable("render.chest");
