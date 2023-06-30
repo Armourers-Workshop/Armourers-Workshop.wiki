@@ -5,13 +5,6 @@ AW add a `wardrobe` field to all entities in KubeJS
 var wardrobe = entity.wardrobe;
 ```
 
-Although you can always get the wardrobe object, but you can't change wardrobe when AW unsupported entity, so you need check it first:
-```js
-if (wardrobe.isValid()) {
-    // dosomething.
-}
-```
-
 
 ### Skin
 
@@ -62,6 +55,13 @@ skin.removeFrom(itemStack);
 ```
 
 ### Control
+
+Although you can always get the wardrobe object, but you can't change wardrobe when AW unsupported entity, so you need check it first:
+```js
+if (wardrobe.isValid()) {
+    // dosomething.
+}
+```
 
 Get a equipped skin item stack from entity:
 ```js
