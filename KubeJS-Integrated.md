@@ -15,7 +15,7 @@ if (wardrobe.isValid()) {
 
 ### Skin
 
-For get a skin object, you need to use `wardrobe.loadSkin` or `wardrobe.loadSkinFromDB`.
+For get a skin object.
 ```js
 skin = wardrobe.loadSkin("ks:13776");
 skin = wardrobe.loadSkinFromDB("ks:13776");
@@ -29,44 +29,44 @@ if (g_skin === null) {
 skin = g_skin;
 ```
 
-For get a skin object from item stack, you need to use `wardrobe.loadSkinByItem`.
+For get a skin object from item stack.
 ```js
 skin = wardrobe.loadSkinByItem(itemStack);
 ```
 
-For get a skin object to item stack, you need to use `skin.asItemStack()`.
+For get a skin object to item stack.
 ```js
 itemStack = skin.asItemStack();
 ```
 
-For get a skin object type, you need to use `skin.type`.
+For get a skin object type.
 ```js
 skin_type = skin.type;
 ```
 
-For get a skin object identifier, you need to use `skin. identifier `.
+For get a skin object identifier.
 ```js
 skin_identifier = skin.identifier;
 ```
 
-For add a skin object into item stack, you need to use `skin.addTo`.
+For add a skin object into item stack.
 ```js
 skin.addTo(itemStack);
 ```
 
-For clear a skin object from item stack, you need to use `skin.removeFrom`.
+For clear a skin object from item stack.
 ```js
 skin.removeFrom(itemStack);
 ```
 
 ### Control
 
-For get a equipped skin item stack from entity, you need to use `wardrobe.getItem(type, slot)`
+For get a equipped skin item stack from entity.
 ```js
 itemStack = wardrobe.getItem("outfit", 0);
 ```
 
-For equip a skin item stack into entity, you need to use `wardrobe.setItem(type, slot, itemStack)`.
+For equip a skin item stack into entity.
 ```js
 wardrobe.setItem(skin.type, 0, skin.asItemStack());
 ```
@@ -76,12 +76,12 @@ For unequip a skin item stack from entity, you need equip a air item stack.
 wardrobe.setItem("outfit", 0, AIR_ITEM_STACK);
 ```
 
-For unequip all skin item stack from entity, you need to use `wardrobe.clear()`.
+For unequip all skin item stack from entity.
 ```js
 wardrobe.clear();
 ```
 
-For change the render optins, you need to use `wardrobe.enable` or `wardrobe.disable`.
+For change the render optins.
 ```js
 wardrobe.enable("render.head");
 wardrobe.enable("render.chest");
