@@ -5,7 +5,7 @@ AW add a `wardrobe` field to all entities in KubeJS
 var wardrobe = entity.wardrobe;
 ```
 
-Although you can always get the wardrobe object, but you can't change wardrobe when AW unsupported entity, so you need to use `wardrobe.isVaild()` check it first.
+Although you can always get the wardrobe object, but you can't change wardrobe when AW unsupported entity, so you need check it first:
 ```js
 if (wardrobe.isValid()) {
     // dosomething.
@@ -17,14 +17,16 @@ if (wardrobe.isValid()) {
 
 Get a skin object:
 ```js
-skin = wardrobe.loadSkin("ks:13776");
-skin = wardrobe.loadSkinFromDB("ks:13776");
+skin = wardrobe.loadSkin("ks:10830");
+skin = wardrobe.loadSkin("db:xxxxx"); // <WorldDir>/skin-database/objects/xxxxx
+skin = wardrobe.loadSkinFromDB("ks:10830");
+skin = wardrobe.loadSkinFromDB("ws:/path/to/file.armour"); // <GameDir>/skin-library/path/to/file.armour
 ```
 
-That `wardrobe.loadSkinFromDB` will save the skin to the skin database, and the returns a skin object pointing to db. so you need call once at the right time, and then reuse this skin object.
+That `wardrobe.loadSkinFromDB` will save the skin to the skin skin-database, and the returns a object referenced to skin-database. so you just call once at the right time, and then reuse this skin object.
 ```js
 if (global_skin === null) {
-    global_skin = wardrobe.loadSkinFromDB("ks:13776");
+    global_skin = wardrobe.loadSkinFromDB("ks:10830");
 }
 skin = global_skin;
 ```
@@ -49,12 +51,12 @@ Get a skin object identifier:
 skin_identifier = skin.identifier;
 ```
 
-Add a skin object into item stack:
+Add a skin into item stack:
 ```js
 skin.addTo(itemStack);
 ```
 
-Clear a skin object from item stack:
+Clear a skin from item stack:
 ```js
 skin.removeFrom(itemStack);
 ```
@@ -71,9 +73,9 @@ Equip a skin item stack into entity:
 wardrobe.setItem(skin.type, 0, skin.asItemStack());
 ```
 
-Unequip a skin item stack from entity, you need equip a air item stack:
+Unequip a skin item stack from entity, you need equip a empty item stack:
 ```js
-wardrobe.setItem("outfit", 0, AIR_ITEM_STACK);
+wardrobe.setItem("outfit", 0, Item.empty);
 ```
 
 Unequip all skin item stack from entity:
@@ -88,4 +90,18 @@ wardrobe.enable("render.chest");
 wardrobe.enable("render.legs");
 wardrobe.enable("render.feet");
 wardrobe.disable("render.extra");
+```
+
+
+### Example
+
+```js
+EntityEvents.spawned("minecraft:zombie", event => {
+    var wardrobe = event.entity.wardrobe;
+    if (wardrobe.isVaild()) {
+        var skin = wardrobe.loadSkin("ks:10830");
+        wardrobe.setItem(skin.type, 0, skin.itemStack);
+        console.log("set outfit: " + event.entity.wardrobe);
+    }
+})
 ```
