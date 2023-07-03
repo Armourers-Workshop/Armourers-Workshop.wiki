@@ -1,4 +1,4 @@
-**The current permission system only valid on 1.16/1.18 forge**
+**The current permission system only valid on 1.16+ forge**
 
 
 | Node Name | Description |
@@ -36,3 +36,10 @@
 | armourers_workshop.armourer.open-gui |  |
 | armourers_workshop.outfit-maker.open-gui |  |
 | armourers_workshop.advanced-skin-builder.open-gui |  |
+
+
+Recommended install luckperm mod
+```
+/luckperms group default permission set armourers_workshop.* true
+```
+
