@@ -8,20 +8,30 @@ var wardrobe = entity.wardrobe;
 
 ### Skin
 
+you can access skin by domain:
+```js
+skin_identifier = "ks:10830"; // from <GlobalSkinLibrary>/<globalSkinId>
+skin_identifier = "db:xxxxx"; // from <WorldDir>/skin-database/objects/xxxxx
+skin_identifier = "ws:/path/to/file.armour"; // from <GameDir>/skin-library/path/to/file.armour
+```
+
 Get a skin object:
 ```js
-skin = wardrobe.loadSkin("ks:10830");
-skin = wardrobe.loadSkin("db:xxxxx"); // <WorldDir>/skin-database/objects/xxxxx
-skin = wardrobe.loadSkinFromDB("ks:10830");
-skin = wardrobe.loadSkinFromDB("ws:/path/to/file.armour"); // <GameDir>/skin-library/path/to/file.armour
+skin = wardrobe.loadSkin(skin_identifier);
+skin = wardrobe.loadSkin(skin_identifier); 
+skin = wardrobe.loadSkinFromDB(skin_identifier);
+skin = wardrobe.loadSkinFromDB(skin_identifier); 
 ```
 
 That `wardrobe.loadSkinFromDB` will save the skin to the skin skin-database, and the returns a object referenced to skin-database. so you just call once at the right time, and then reuse this skin object.
 ```js
-if (global_skin === null) {
-    global_skin = wardrobe.loadSkinFromDB("ks:10830");
+skin_identifier = "ks:10830";
+skin = all_loaded_skins[skin_identifier];
+if (skin == null) {
+    skin = wardrobe.loadSkinFromDB(skin_identifier);
+    all_loaded_skins[skin_identifier] = skin;
+    console.log("load skin from data base: " + skin_identifier);
 }
-skin = global_skin;
 ```
 
 Get a skin object from item stack:
@@ -95,13 +105,45 @@ wardrobe.disable("render.extra");
 
 ### Example
 
+in the kubejs 6.x
 ```js
+var all_loaded_skins = {}
 EntityEvents.spawned("minecraft:zombie", event => {
-    var wardrobe = event.entity.wardrobe;
-    if (wardrobe.isVaild()) {
-        var skin = wardrobe.loadSkin("ks:10830");
-        wardrobe.setItem(skin.type, 0, skin.itemStack);
-        console.log("set outfit: " + event.entity.wardrobe);
+  var wardrobe = event.entity.wardrobe;
+  if (wardrobe.isValid()) {
+    var ids = ["ks:10830", "ks:13147"];
+    var id = ids[Math.floor(Math.random()*ids.length)]; // random give skin
+    var skin = all_loaded_skins[id];
+    if (skin == null) {
+      skin = wardrobe.loadSkinFromDB(id);
+      all_loaded_skins[id] = skin;
+      console.log("load skin from data base: " + id);
     }
+    wardrobe.setItem(skin.type, 0, skin.asItemStack());
+    console.log("set " + skin.type + " skin: " + id);
+  }
+})
+```
+
+in the kubejs 5.x
+```js
+var all_loaded_skins = {}
+onEvent("entity.spawned", event => {
+  if (event.entity.type != "minecraft:zombie") {
+    return
+  }
+  var wardrobe = event.entity.wardrobe;
+  if (wardrobe.isValid()) {
+    var ids = ["ks:10830", "ks:13147"];
+    var id = ids[Math.floor(Math.random()*ids.length)]; // random give skin
+    var skin = all_loaded_skins[id];
+    if (skin == null) {
+      skin = wardrobe.loadSkinFromDB(id);
+      all_loaded_skins[id] = skin;
+      console.log("load skin from data base: " + id);
+    }
+    wardrobe.setItem(skin.type, 0, skin.asItemStack());
+    console.log("set " + skin.type + " skin: " + id);
+  }
 })
 ```
