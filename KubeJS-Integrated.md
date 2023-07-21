@@ -8,7 +8,7 @@ var wardrobe = entity.wardrobe;
 
 ### Skin
 
-you can access skin by domain:
+Get skin file from sources:
 ```js
 skin_identifier = "ks:10830"; // from <GlobalSkinLibrary>/<globalSkinId>
 skin_identifier = "db:xxxxx"; // from <WorldDir>/skin-database/objects/xxxxx
@@ -18,9 +18,7 @@ skin_identifier = "ws:/path/to/file.armour"; // from <GameDir>/skin-library/path
 Get a skin object:
 ```js
 skin = wardrobe.loadSkin(skin_identifier);
-skin = wardrobe.loadSkin(skin_identifier); 
 skin = wardrobe.loadSkinFromDB(skin_identifier);
-skin = wardrobe.loadSkinFromDB(skin_identifier); 
 ```
 
 That `wardrobe.loadSkinFromDB` will save the skin to the skin skin-database, and the returns a object referenced to skin-database. so you just call once at the right time, and then reuse this skin object.
