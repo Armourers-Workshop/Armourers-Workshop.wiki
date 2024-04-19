@@ -29,7 +29,7 @@ And then open the model picker dialog with shortcut `CTRL + I` or `CMD + I`.
 > [!WARNING]
 > Change the skin type will clear all contents
 
-<img width="854" alt="image" src="https://github.com/Armourer s-Workshop/Armourers-Workshop/assets/6903353/c7db892c-0372-4309-ab46-4d1ba60ede60">
+<img width="854" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/c7db892c-0372-4309-ab46-4d1ba60ede60">
 
 Select the model file you needs, the interactive same the skin library.
 
