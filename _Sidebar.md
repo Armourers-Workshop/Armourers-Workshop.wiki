@@ -49,7 +49,7 @@
   * [![](http://plushie.moe/projects/armourers_workshop/wiki/items/hue-tool.png) Hue Tool](Items#hue-tool)
   * [![](http://plushie.moe/projects/armourers_workshop/wiki/items/blend-tool.png) Blending Tool](Items#blending-tool)
 ## Tutorials
-* [Normal Skin](Normal-Skin-Tutorial)
+* [Basic Skin](Basic-Skin-Tutorial)
 * [Advanced Skin](Advanced-Skin-Tutorial)
 ## Miscellaneous
 * [Global Library Rules](Global-Library-Rules)
