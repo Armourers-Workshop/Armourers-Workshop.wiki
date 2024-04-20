@@ -12,7 +12,7 @@
 * [Change Log (1.7.10)](Change-Log-(1.7.10))
 ## [Blocks](Blocks)
 * [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/armourer.png) Armourer](Blocks#Armourer)
-* [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/armourer.png) Advanced Skin Builder](Blocks#AdvancedSkinBuilder)
+* [![]() Advanced Skin Builder](Advanced-Skin-Builder)
 * [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/skin-library.png) Skin Library](Blocks#Skin-Library)
 * [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/global-skin-library.png) Global Skin Library](Blocks#Global-Skin-Library)
 * [![](http://plushie.moe/projects/armourers_workshop/wiki/blocks/skin-cube.png) Skin Cubes](Blocks#Skin-Cubes)
