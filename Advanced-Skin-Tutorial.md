@@ -115,7 +115,7 @@ For bones that do not abide by bone conventions, its will be added to the static
 > [!WARNING]
 > The static node not supported in skin rendering.
 
-<img width="854" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/1a0c6ff1-d81f-48d8-8fe0-64106ea50e82">
+<img width="854" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/8ca824c5-dd38-4743-a5cd-64cfdc106636">
 
 Enter the name and description of the skin on the left of the GUI.
 
