@@ -1,161 +1,157 @@
 # 基础模型
 
-The advanced skin allows combine multiple skin of the part type to a complex skin.
+高级时装允许你将多个部件时装组合成一个复杂的时装。
 
-So first we needs create a skin of the part type by the `armourer`, and the put that skins in your inventory. 
+因此，我们需要先使用 `时装工坊` 创建一些部件类型的时装，并将时装放入你的背包中。
 
 ## 建造
 
-Place the advanced skin builder block in the Minecraft.
-
-And then right click to open the GUI.
+首先在 Minecraft 中放置一个高级时装建造台, 并使用鼠标右键打开主界面。
 
 <img width="854" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/41b72ff8-4465-412e-a910-97c8c6aa6989">
 
-Click the skin type name on the top right to change the skin type you needs.
+点击右上角的时装类型弹出时装类型列表，切换为你最终想要制作的时装类型。
 
 > [!WARNING]
-> Change the skin type will clear all contents
+> 改变时装类型时将会清空所有的内容
 
 <img width="854" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/6b1453f0-ce49-4ebb-9ab5-582702b238a5">
 
-After change skin type, we see have some default root nodes.
+更改皮肤类型后，我们将会看到一些默认的根节点。
 
-The root node will automatic bind to the bone, so we can't change the name or remove it.
+这些根节点会自动绑定到骨骼，因此我们无法更改名称或删除它。
 
-Use the mouse right click in the node tree (at arrow) to open the node menu.
+使用鼠标右键点击节点树（箭头处）可打开节点菜单。
 
-- Add Node: Add a new child node in selected node.
-- Copy Node: Copy the selected node and child nodes to the pasteboard.
-- Paste Node: Paste a node from the pasteboard.
-- Duplicate Node: Duplicate selected node in current hierarchy, only work when selected a child node. 
-- Move Up: Move the selected node level to up.
-- Move to Top: Move the selected node level to top.
-- Move Down: Move the selected node level to down.
-- Move to Bottom: Move the selected node level to bottom.
+- 添加节点：在选定的节点中添加新的子节点。
+- 复制节点: 将选定的节点和所有子节点复制到粘贴板中。
+- 粘贴节点: 将粘贴板的节点粘贴到当前位置下。
+- 重复节点: 快速复制一个节点到当前位置，仅在选择子节点时才有效。
+- 上移: 将选定的节点向上移动。
+- 上移到顶部: 将选定的节点移至顶部。
+- 下移: 选定的节点向下移动。
+- 下移到底部: 将选定的节点移至底部。
 
 > [!TIP]
-> When node only one part, don’t need a child node.
+> 当节点只有一部件时，不需要子节点。
 
 <img width="854" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/ceb04f94-8672-4ad8-b660-1568686363e8">
 <img width="854" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/594bc935-573c-46b4-91c4-03851c9610ef">
 
-And then we need to choose a skin of part type for the node.
+接下来我们需要为节点附加部件时装。
 
-1. The node name, click to change it when a child node.
-2. The skin of part type of node, click to open menu.
-3. The translate of node, click slider to change it.
-4. The rotate of node, click slider to change it.
-5. The scale of node, click slider to change it.
-6. Set false will disable rendering.
-7. Set true will mirror the rendering.
-8. Set skin from `block bench model`.
-9. Set skin to none.
-10. Set skin from inventory.
-11. Set skin from history.
+1. 节点名称，当子节点时点击即可更改。
+2. 当前附加的部件时装，点击打开选择菜单。
+3. 节点的平移，点击滑块来改变它。
+4. 节点的旋转，点击滑块可以改变。
+5. 节点的缩放，点击滑块可以改变。
+6. 关闭时将禁用渲染。
+7. 开启时将映射渲染。
+8. 导入并选择 `Block Bench 模型`。
+9. 清空当前的时装。
+10. 从背包中选择一个时装。
+11. 从历史中选择一个时装。
 
 <img width="854" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/22a76503-e9d0-42a3-970e-8c28b30bf6c3">
 
-Enter the name and description of the skin on the left of the GUI.
+在主界面的左侧可以输入时装的名称和描述。
 
-Config the skin properties on the right (at arrow) of the GUI.
+在主界面的右侧（箭头处）可以配置时装的属性。
 
 <img width="854" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/a9ac16f9-18da-470d-9a75-d78e1a6c8b3c">
 
-Export your model into inventory with with shortcut `CTRL + E` or `CMD + E`.
+使用快捷键 `CTRL + E` 或 `CMD + E` 将模型导出到背包中。
 
 <img width="854" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/82bb03ea-943d-435b-8da4-e4a4e4bf97b1">
 
-Now, enjoy it.
+然后就可以正常使用了。
 
 # Block Bench 模型
 
-The advanced skin allows importing some `block bench model`(extension `.bbmodel`) into advanced skin builder.
+高级时装允许您导入 `block bench 模型` (扩展名 `.bbmodel`) 到高级时装建造台中.
 
-Of course your needs abide by some [bone conventions](#bone-conventions) and [bone restrictions](#bone-restrictions).
+当然你需要遵循 [骨骼约定](#bone-conventions) 和 [骨骼限制](#bone-restrictions).
 
 ### 导入
 
 <img width="854" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/0bfed48d-ecdf-4f49-a063-552e0f73f2e6">
 
-Put your `.bbmodel` files in the `<game dir>/armourers_workshop/model-imports` directory.
+首先将一个 `.bbmodel` 文件放置在 `<game dir>/armourers_workshop/model-imports` 目录下。
 
 <img width="854" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/3eae6aea-6c07-47df-958b-1a1f57a176ba">
 
-Place the advanced skin builder block in the Minecraft.
-
-And then right click to open the GUI.
+然后在 Minecraft 中放置一个高级时装建造台, 并使用鼠标右键打开主界面。
 
 <img width="854" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/41b72ff8-4465-412e-a910-97c8c6aa6989">
 
-Click the skin type name on the top right to change the skin type you needs.
+点击右上角的时装类型弹出时装类型列表，切换为你最终想要制作的时装类型。
 
-And then open the model picker dialog with shortcut `CTRL + I` or `CMD + I`.
+然后使用快捷键 `CTRL + I` 或 `CMD + I` 打开模型选择的对话框。
 
 > [!WARNING]
-> Change the skin type will clear all contents
+> 改变时装类型时将会清空所有的内容
 
 <img width="854" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/c7db892c-0372-4309-ab46-4d1ba60ede60">
 
-Select the model file you needs, the interactive same the skin library.
+选择你想要导入的的模型文件，交互同资源库。
 
-After select the model file, click the `OK` button to start importing.
+当你选择中一个模型文件后，点击击 `确定` 按钮就可以开始导入了。
 
 > [!TIP]
-> The selected model file must abide by [bone conventions](#bone-conventions) of the skin type.
+> 所选模型文件必须遵守该时装类型的 [骨骼约定](#bone-conventions) 。
 
 <img width="854" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/10c8f23e-aa98-4943-9e69-bc795212584d">
 
-Check the import status of each node in the node tree view.
+你可以在节点树中查看各个节点的导入状态。
 
-Your can change the model of the node by left of the node name.
+你可以通过节点名称左边的按钮更改附加的模型。
 
-For bones that do not abide by bone conventions, its will be added to the static node.
+对于那些不遵守骨骼约定的骨骼，它们将被添加到静态节点。
 
 > [!WARNING]
-> The static node not supported in skin rendering.
+> 静态节点目录不支持渲染。
 
 <img width="854" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/8ca824c5-dd38-4743-a5cd-64cfdc106636">
 
-Enter the name and description of the skin on the left of the GUI.
+在主界面的左侧可以输入时装的名称和描述。
 
-Config the skin properties on the right (at arrow) of the GUI.
+在主界面的右侧（箭头处）可以配置时装的属性。
 
 <img width="854" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/a3ca61a0-f34b-4c5f-8044-f858f819d38e">
 
-Export your model into inventory with with shortcut `CTRL + E` or `CMD + E`.
+使用快捷键 `CTRL + E` 或 `CMD + E` 将模型导出到背包中。
 
 <img width="854" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/f53941b4-3750-4017-ae44-9e9a35e1ade2">
 
-Now, enjoy it.
+然后就可以正常使用了。
 
-### 骨骼命名约定
-| Bone Name | Node Name |
-|-----------|-----------|
-|Head|Root - Head|
-|Chest|Root - Chest|
-|Torso|Root - Torso|
-|Skirt|Root - Skirt|
-|Arm_L|Root - Left Arm|
-|Arm_R|Root - Right Arm|
-|Hand_L|Root - Left Hand|
-|Hand_R|Root - Right Hand|
-|Thigh_L|Root - Left Thigh|
-|Thigh_R|Root - Right Thigh|
-|Leg_L|Root - Left Leg|
-|Leg_R|Root - Right Leg|
-|Foot_L|Root - Left Foot|
-|Foot_R|Root - Right Foot|
-|Wing_L|Root - Left Wing|
-|Wing_R|Root - Right Wing|
-|Phalanx_L|Root - Left Phalanx|
-|Phalanx_R|Root - Right Phalanx|
+### 骨骼约定
+| 骨骼名称   |  节点名称             |
+|-----------|----------------------|
+| Head      | Root - Head          |
+| Chest     | Root - Chest         |
+| Torso     | Root - Torso         |
+| Skirt     | Root - Skirt         |
+| Arm_L     | Root - Left Arm      |
+| Arm_R     | Root - Right Arm     |
+| Hand_L    | Root - Left Hand     |
+| Hand_R    | Root - Right Hand    |
+| Thigh_L   | Root - Left Thigh    |
+| Thigh_R   | Root - Right Thigh   |
+| Leg_L     | Root - Left Leg      |
+| Leg_R     | Root - Right Leg     |
+| Foot_L    | Root - Left Foot     |
+| Foot_R    | Root - Right Foot    |
+| Wing_L    | Root - Left Wing     |
+| Wing_R    | Root - Right Wing    |
+| Phalanx_L | Root - Left Phalanx  |
+| Phalanx_R | Root - Right Phalanx |
 
-Template file: [bipped.bbmodel](../blob/develop/web/doc/template/bipped.bbmodel?raw=true)
+模板文件：[bipped.bbmodel](../blob/develop/web/doc/template/bipped.bbmodel?raw=true)
 
-Supported Skin Type: `Head`/`Chest`/`Feet`/`Legs`/`Wings`/`Outfit`
+所支持的时装类型：`Head`/`Chest`/`Feet`/`Legs`/`Wings`/`Outfit`
 
-| Bone Name | Node Name |
+| 骨骼名称 | 节点名称 |
 |-----------|-----------|
 |Head|Root - Head|
 |Neck|Root - Neck|
@@ -170,26 +166,26 @@ Supported Skin Type: `Head`/`Chest`/`Feet`/`Legs`/`Wings`/`Outfit`
 |Leg_RB|Root - Right Hind Leg|
 |Tail|Root - Tail|
 
-Template file: [horse.bbmodel](../blob/develop/web/doc/template/horse.bbmodel?raw=true)
+模板文件：[horse.bbmodel](../blob/develop/web/doc/template/horse.bbmodel?raw=true)
 
-Supported Skin Type: `Horse`
+所支持的时装类型：`Horse`
 
 
-| Bone Name | Node Name |
+| 骨骼名称 | 节点名称 |
 |-----------|-----------|
 |Body|Root - Body|
 
-Supported Skin Type: `Minecart`
+所支持的时装类型：`Minecart`
 
-| Bone Name | Node Name |
+| 骨骼名称 | 节点名称 |
 |-----------|-----------|
 |Body|Root - Body|
 |Paddle_L|Root - Left Paddle|
 |Paddle_R|Root - Right Paddle|
 
-Supported Skin Type: `Boat`
+所支持的时装类型：`Boat`
 
-| Bone Name | Node Name |
+| 骨骼名称 | 节点名称 |
 |-----------|-----------|
 |Arrow|Root - Arrow|
 |Frame0|Root - Frame 0|
@@ -197,44 +193,42 @@ Supported Skin Type: `Boat`
 |Frame2|Root - Frame 2|
 |Frame3|Root - Frame 3|
 
-Supported Skin Type: `Bows`
+所支持的时装类型：`Bows`
 
-| Bone Name | Node Name |
+| 骨骼名称 | 节点名称 |
 |-----------|-----------|
 |Hook|Root - Hook|
 |Frame0|Root - Rod|
 |Frame1|Root - Rod (Cast)|
 
-Supported Skin Type: `Fishing Rod`
+所支持的时装类型：`Fishing Rod`
 
 ### 骨骼限制
 
 <img width="724" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/02f5f62d-6846-4e22-b677-e951fb06ed4c">
 
-The convention bone needs to set the **correct** `pivot`, and we will use the `pivot` as the origin point of the bone.
+首先约定的骨骼需要设置 **正确** 的 `pivot` ，因为我们将使用 `pivot` 作为骨骼的原点。
 
-The convention bone will ignore any rotation when import, but you can still rotate it for testing and previewing model.
-
-
-> [!TIP]
-> The bipped `Chest` and `Torso` bone pivot always move up (0, 6, 0), so you need to move down (0, 6, 0). 
+导入约定的骨骼时我们将忽略任何旋转，但你依然可以旋转以测试和预览模型。
 
 > [!TIP]
-> If you need to rotate a convention bone, you must add a child bone and then rotate it.
+> bipped `Chest` 和 `Torso` 骨骼的 `pivot` 始终上移 (0, 6, 0)，因此你设计时需要下移 (0, 6, 0)。
+
+> [!TIP]
+> 如果你需要旋转约定的骨骼，你需要先添加子骨骼，然后旋转子骨骼。
 
 ### 纹理
 
 <img width="833" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/0df11d5c-5633-4e4a-8088-6ef107820d34">
 
-For the animated texture, you need add animated texture and config it in your block bench project.
+支持动画纹理，你需要在 `Block Bench` 工程中添加动画纹理并配置它。
 
 <img width="813" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/ac5c5f4f-9868-4522-9f31-640c6120f80b">
 
-For the lighting texture, your need add normal texture and rename it use main texture name + `_s`.
+支持发光纹理，您需要添加普通纹理并使用主纹理名称 + `_s` 对其进行重命名。
 
-For the particle texture, currently not supported.
+目录不支持料子纹理。
 
 ### 动画
 
-Coming soon...
-
+即将推出...
