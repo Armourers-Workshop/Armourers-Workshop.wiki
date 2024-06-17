@@ -230,7 +230,7 @@ For the animated texture, you need add animated texture and config it in your bl
 
 <img width="813" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/ac5c5f4f-9868-4522-9f31-640c6120f80b">
 
-For the lighting texture, your need add normal texture and rename it use main texture name + `_s`.
+For the lighting texture, you need to set the render mode to `emissive` in the multi-texture models, or add normal texture and rename it use main texture name + `_s` in the single-texture models.
 
 For the particle texture, currently not supported.
 
