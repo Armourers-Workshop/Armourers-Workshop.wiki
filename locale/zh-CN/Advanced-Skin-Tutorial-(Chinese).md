@@ -225,7 +225,7 @@
 
 <img width="813" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/ac5c5f4f-9868-4522-9f31-640c6120f80b">
 
-支持发光纹理，您需要添加普通纹理并使用主纹理名称 + `_s` 对其进行重命名。
+支持发光纹理，对于多纹理的模型您需要将纹理渲染模式改为自发光，对于单个纹理的模型你需要添加普通纹理并改名为 主纹理名称 + `_s`。
 
 目录不支持料子纹理。
 
