@@ -232,6 +232,11 @@ For the animated texture, you need add animated texture and config it in your bl
 
 For the lighting texture, you need to set the render mode to `emissive` in the multi-texture models, or add normal texture and rename it use main texture name + `_s` in the single-texture models.
 
+|prefix|func|
+|_e|self-emissive texture (multiple textures: you also can set render mode to emissive)|
+|_s| specular map texture|
+|_n| normal map texture|
+
 For the particle texture, currently not supported.
 
 ### Animation
