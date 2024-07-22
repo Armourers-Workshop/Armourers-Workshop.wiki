@@ -261,8 +261,11 @@ Autoplay Animaton
 Manual play animation
 
 `/armourers animation entity @e play <animation name> <play count>`
+
 `/armourers animation block x y z play <animation name> <play count>`
+
 `/armourers animation entity @e stop [animation name]`
+
 `/armourers animation block x y z stop [animation name]`
 
 
