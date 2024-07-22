@@ -230,16 +230,39 @@ For the animated texture, you need add animated texture and config it in your bl
 
 <img width="813" alt="image" src="https://github.com/Armourers-Workshop/Armourers-Workshop/assets/6903353/ac5c5f4f-9868-4522-9f31-640c6120f80b">
 
-For the lighting texture, you need to set the render mode to `emissive` in the multi-texture models, or add normal texture and rename it use main texture name + `_s` in the single-texture models.
+For the lighting texture, you can add the suffix to file name.
 
-|prefix|func|
-|_e|self-emissive texture (multiple textures: you also can set render mode to emissive)|
-|_s| specular map texture|
-|_n| normal map texture|
+| suffix | feature |
+|--------|---------|
+| _e     | self-emissive texture (multiple textures: you also can set render mode to emissive) |
+| _s     | specular map texture |
+| _n     | normal map texture |
 
 For the particle texture, currently not supported.
 
 ### Animation
 
-Coming soon...
+Autoplay Animaton
+| animation name | function |
+|------|------|
+| idle | play when no action |
+| walk | play when walk |
+| run  | play when run | 
+| jump | play when jump |
+| sneak | play when sneak |
+| swim | play when swim |
+| fly | play when fly |
+| fall_fly | play when fall fly |
+| ride | play when ride |
+| boat | play when drive boat |
+| crawl | |
+| climb | |
+
+Manual play animation
+
+`/armourers animation entity @e play <animation name> <play count>`
+`/armourers animation block x y z play <animation name> <play count>`
+`/armourers animation entity @e stop [animation name]`
+`/armourers animation block x y z stop [animation name]`
+
 
