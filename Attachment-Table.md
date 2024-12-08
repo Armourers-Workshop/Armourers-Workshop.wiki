@@ -1,3 +1,5 @@
+# A Attachment Table
+
 | Attachment Name | Group Name (Block Bench) | Description |
 |-----------------|--------------------------|-------------|
 | armourers:leftHand | LeftHandLocator <br/> LeftHandLocator1..9 | the left hand item rendering position. <br/> we allow multiple hands, but only rendering mainhand item. |
