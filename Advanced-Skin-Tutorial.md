@@ -242,6 +242,9 @@ For the particle texture, currently not supported.
 
 ### Animation
 
+> [!WARNING]
+> You can't add animation to the main bone
+
 Autoplay Animaton
 | animation name | function |
 |------|------|
