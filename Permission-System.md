@@ -1,4 +1,4 @@
-**The current permission system only valid on 1.16+ forge**
+**The current permission system only valid on 1.16+ forge/fabric**
 
 
 | Node Name | Description |
